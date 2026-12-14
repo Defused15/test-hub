@@ -1,654 +1,5 @@
 [
   {
-    "id": "t:1791817737656",
-    "date": 1791817737656,
-    "stats": {
-      "total": 105,
-      "expected": 105,
-      "unexpected": 0,
-      "flaky": 0,
-      "skipped": 0
-    },
-    "duration": 142551.145,
-    "projectNames": [
-      "chromium",
-      "firefox",
-      "webkit"
-    ],
-    "tests": [
-      {
-        "title": "API returns 100 posts",
-        "project": "chromium",
-        "duration": 989,
-        "outcome": "expected"
-      },
-      {
-        "title": "UI renders all cards",
-        "project": "chromium",
-        "duration": 593,
-        "outcome": "expected"
-      },
-      {
-        "title": "Card titles match API data",
-        "project": "chromium",
-        "duration": 915,
-        "outcome": "expected"
-      },
-      {
-        "title": "Card bodies match API data",
-        "project": "chromium",
-        "duration": 894,
-        "outcome": "expected"
-      },
-      {
-        "title": "API returns 100 posts",
-        "project": "firefox",
-        "duration": 1871,
-        "outcome": "expected"
-      },
-      {
-        "title": "UI renders all cards",
-        "project": "firefox",
-        "duration": 647,
-        "outcome": "expected"
-      },
-      {
-        "title": "Card titles match API data",
-        "project": "firefox",
-        "duration": 1346,
-        "outcome": "expected"
-      },
-      {
-        "title": "Card bodies match API data",
-        "project": "firefox",
-        "duration": 1196,
-        "outcome": "expected"
-      },
-      {
-        "title": "API returns 100 posts",
-        "project": "webkit",
-        "duration": 5983,
-        "outcome": "expected"
-      },
-      {
-        "title": "UI renders all cards",
-        "project": "webkit",
-        "duration": 812,
-        "outcome": "expected"
-      },
-      {
-        "title": "Card titles match API data",
-        "project": "webkit",
-        "duration": 1715,
-        "outcome": "expected"
-      },
-      {
-        "title": "Card bodies match API data",
-        "project": "webkit",
-        "duration": 1511,
-        "outcome": "expected"
-      },
-      {
-        "title": "Outer iframe loads with title",
-        "project": "chromium",
-        "duration": 932,
-        "outcome": "expected"
-      },
-      {
-        "title": "Inner iframe loads with title",
-        "project": "chromium",
-        "duration": 559,
-        "outcome": "expected"
-      },
-      {
-        "title": "Click Me link is visible in inner iframe",
-        "project": "chromium",
-        "duration": 559,
-        "outcome": "expected"
-      },
-      {
-        "title": "Clicked message hidden before interaction",
-        "project": "chromium",
-        "duration": 427,
-        "outcome": "expected"
-      },
-      {
-        "title": "Click Me shows confirmation message",
-        "project": "chromium",
-        "duration": 564,
-        "outcome": "expected"
-      },
-      {
-        "title": "Outer iframe loads with title",
-        "project": "firefox",
-        "duration": 648,
-        "outcome": "expected"
-      },
-      {
-        "title": "Inner iframe loads with title",
-        "project": "firefox",
-        "duration": 610,
-        "outcome": "expected"
-      },
-      {
-        "title": "Click Me link is visible in inner iframe",
-        "project": "firefox",
-        "duration": 539,
-        "outcome": "expected"
-      },
-      {
-        "title": "Clicked message hidden before interaction",
-        "project": "firefox",
-        "duration": 898,
-        "outcome": "expected"
-      },
-      {
-        "title": "Click Me shows confirmation message",
-        "project": "firefox",
-        "duration": 831,
-        "outcome": "expected"
-      },
-      {
-        "title": "Outer iframe loads with title",
-        "project": "webkit",
-        "duration": 832,
-        "outcome": "expected"
-      },
-      {
-        "title": "Inner iframe loads with title",
-        "project": "webkit",
-        "duration": 909,
-        "outcome": "expected"
-      },
-      {
-        "title": "Click Me link is visible in inner iframe",
-        "project": "webkit",
-        "duration": 798,
-        "outcome": "expected"
-      },
-      {
-        "title": "Clicked message hidden before interaction",
-        "project": "webkit",
-        "duration": 786,
-        "outcome": "expected"
-      },
-      {
-        "title": "Click Me shows confirmation message",
-        "project": "webkit",
-        "duration": 1412,
-        "outcome": "expected"
-      },
-      {
-        "title": "navigation buttons display",
-        "project": "chromium",
-        "duration": 814,
-        "outcome": "expected"
-      },
-      {
-        "title": "Home button",
-        "project": "chromium",
-        "duration": 504,
-        "outcome": "expected"
-      },
-      {
-        "title": "About button",
-        "project": "chromium",
-        "duration": 535,
-        "outcome": "expected"
-      },
-      {
-        "title": "Blog button",
-        "project": "chromium",
-        "duration": 507,
-        "outcome": "expected"
-      },
-      {
-        "title": "Portfolio button",
-        "project": "chromium",
-        "duration": 642,
-        "outcome": "expected"
-      },
-      {
-        "title": "Contact button",
-        "project": "chromium",
-        "duration": 506,
-        "outcome": "expected"
-      },
-      {
-        "title": "Go Back button from About returns to home",
-        "project": "chromium",
-        "duration": 1001,
-        "outcome": "expected"
-      },
-      {
-        "title": "Go Back button from Blog returns to home",
-        "project": "chromium",
-        "duration": 1140,
-        "outcome": "expected"
-      },
-      {
-        "title": "Go Back button from Portfolio returns to home",
-        "project": "chromium",
-        "duration": 742,
-        "outcome": "expected"
-      },
-      {
-        "title": "Go Back button from Contact returns to home",
-        "project": "chromium",
-        "duration": 961,
-        "outcome": "expected"
-      },
-      {
-        "title": "navigation buttons display",
-        "project": "firefox",
-        "duration": 553,
-        "outcome": "expected"
-      },
-      {
-        "title": "Home button",
-        "project": "firefox",
-        "duration": 591,
-        "outcome": "expected"
-      },
-      {
-        "title": "About button",
-        "project": "firefox",
-        "duration": 630,
-        "outcome": "expected"
-      },
-      {
-        "title": "Blog button",
-        "project": "firefox",
-        "duration": 630,
-        "outcome": "expected"
-      },
-      {
-        "title": "Portfolio button",
-        "project": "firefox",
-        "duration": 721,
-        "outcome": "expected"
-      },
-      {
-        "title": "Contact button",
-        "project": "firefox",
-        "duration": 864,
-        "outcome": "expected"
-      },
-      {
-        "title": "Go Back button from About returns to home",
-        "project": "firefox",
-        "duration": 1660,
-        "outcome": "expected"
-      },
-      {
-        "title": "Go Back button from Blog returns to home",
-        "project": "firefox",
-        "duration": 1166,
-        "outcome": "expected"
-      },
-      {
-        "title": "Go Back button from Portfolio returns to home",
-        "project": "firefox",
-        "duration": 1811,
-        "outcome": "expected"
-      },
-      {
-        "title": "Go Back button from Contact returns to home",
-        "project": "firefox",
-        "duration": 762,
-        "outcome": "expected"
-      },
-      {
-        "title": "navigation buttons display",
-        "project": "webkit",
-        "duration": 1201,
-        "outcome": "expected"
-      },
-      {
-        "title": "Home button",
-        "project": "webkit",
-        "duration": 963,
-        "outcome": "expected"
-      },
-      {
-        "title": "About button",
-        "project": "webkit",
-        "duration": 996,
-        "outcome": "expected"
-      },
-      {
-        "title": "Blog button",
-        "project": "webkit",
-        "duration": 950,
-        "outcome": "expected"
-      },
-      {
-        "title": "Portfolio button",
-        "project": "webkit",
-        "duration": 1300,
-        "outcome": "expected"
-      },
-      {
-        "title": "Contact button",
-        "project": "webkit",
-        "duration": 973,
-        "outcome": "expected"
-      },
-      {
-        "title": "Go Back button from About returns to home",
-        "project": "webkit",
-        "duration": 1288,
-        "outcome": "expected"
-      },
-      {
-        "title": "Go Back button from Blog returns to home",
-        "project": "webkit",
-        "duration": 1725,
-        "outcome": "expected"
-      },
-      {
-        "title": "Go Back button from Portfolio returns to home",
-        "project": "webkit",
-        "duration": 1153,
-        "outcome": "expected"
-      },
-      {
-        "title": "Go Back button from Contact returns to home",
-        "project": "webkit",
-        "duration": 1334,
-        "outcome": "expected"
-      },
-      {
-        "title": "Generate QR Code",
-        "project": "chromium",
-        "duration": 1380,
-        "outcome": "expected"
-      },
-      {
-        "title": "Generate QR Code with empty input",
-        "project": "chromium",
-        "duration": 363,
-        "outcome": "expected"
-      },
-      {
-        "title": "Generate QR Code",
-        "project": "firefox",
-        "duration": 1440,
-        "outcome": "expected"
-      },
-      {
-        "title": "Generate QR Code with empty input",
-        "project": "firefox",
-        "duration": 544,
-        "outcome": "expected"
-      },
-      {
-        "title": "Generate QR Code",
-        "project": "webkit",
-        "duration": 1882,
-        "outcome": "expected"
-      },
-      {
-        "title": "Generate QR Code with empty input",
-        "project": "webkit",
-        "duration": 825,
-        "outcome": "expected"
-      },
-      {
-        "title": "Default slider state on page load",
-        "project": "chromium",
-        "duration": 679,
-        "outcome": "expected"
-      },
-      {
-        "title": "Default slider state on page load",
-        "project": "firefox",
-        "duration": 582,
-        "outcome": "expected"
-      },
-      {
-        "title": "Default slider state on page load",
-        "project": "webkit",
-        "duration": 1396,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar minimum value",
-        "project": "chromium",
-        "duration": 395,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar max value",
-        "project": "chromium",
-        "duration": 903,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar minimum value",
-        "project": "firefox",
-        "duration": 824,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar max value",
-        "project": "firefox",
-        "duration": 566,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar minimum value",
-        "project": "webkit",
-        "duration": 879,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar max value",
-        "project": "webkit",
-        "duration": 758,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar min value",
-        "project": "chromium",
-        "duration": 1263,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar max value",
-        "project": "chromium",
-        "duration": 734,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar min value",
-        "project": "firefox",
-        "duration": 847,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar max value",
-        "project": "firefox",
-        "duration": 1314,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar min value",
-        "project": "webkit",
-        "duration": 1121,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar max value",
-        "project": "webkit",
-        "duration": 1827,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar min value",
-        "project": "chromium",
-        "duration": 717,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar max value",
-        "project": "chromium",
-        "duration": 716,
-        "outcome": "expected"
-      },
-      {
-        "title": "Send Feedback click hides button and shows confirmation",
-        "project": "chromium",
-        "duration": 442,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar min value",
-        "project": "firefox",
-        "duration": 1352,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar max value",
-        "project": "firefox",
-        "duration": 1070,
-        "outcome": "expected"
-      },
-      {
-        "title": "Send Feedback click hides button and shows confirmation",
-        "project": "firefox",
-        "duration": 645,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar min value",
-        "project": "webkit",
-        "duration": 1127,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar max value",
-        "project": "webkit",
-        "duration": 1160,
-        "outcome": "expected"
-      },
-      {
-        "title": "Send Feedback click hides button and shows confirmation",
-        "project": "webkit",
-        "duration": 981,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar min value",
-        "project": "chromium",
-        "duration": 732,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar max value",
-        "project": "chromium",
-        "duration": 765,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar min value",
-        "project": "firefox",
-        "duration": 979,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar max value",
-        "project": "firefox",
-        "duration": 1133,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar min value",
-        "project": "webkit",
-        "duration": 1153,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar max value",
-        "project": "webkit",
-        "duration": 1100,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar min value",
-        "project": "chromium",
-        "duration": 783,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar max value",
-        "project": "chromium",
-        "duration": 729,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar min value",
-        "project": "firefox",
-        "duration": 1469,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar max value",
-        "project": "firefox",
-        "duration": 1142,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar min value",
-        "project": "webkit",
-        "duration": 1236,
-        "outcome": "expected"
-      },
-      {
-        "title": "Range bar max value",
-        "project": "webkit",
-        "duration": 1204,
-        "outcome": "expected"
-      },
-      {
-        "title": "Redirection",
-        "project": "chromium",
-        "duration": 5331,
-        "outcome": "expected"
-      },
-      {
-        "title": "Go Back button",
-        "project": "chromium",
-        "duration": 5305,
-        "outcome": "expected"
-      },
-      {
-        "title": "Redirection",
-        "project": "firefox",
-        "duration": 6277,
-        "outcome": "expected"
-      },
-      {
-        "title": "Go Back button",
-        "project": "firefox",
-        "duration": 6852,
-        "outcome": "expected"
-      },
-      {
-        "title": "Redirection",
-        "project": "webkit",
-        "duration": 6228,
-        "outcome": "expected"
-      },
-      {
-        "title": "Go Back button",
-        "project": "webkit",
-        "duration": 5661,
-        "outcome": "expected"
-      }
-    ]
-  },
-  {
     "id": "t:1791900086306",
     "date": 1791900086306,
     "stats": {
@@ -66283,6 +65634,5857 @@
         "title": "Code set without key events is not verified",
         "project": "webkit",
         "duration": 659,
+        "outcome": "expected"
+      }
+    ]
+  },
+  {
+    "id": "t:1797256884104",
+    "date": 1797256884104,
+    "stats": {
+      "total": 972,
+      "expected": 970,
+      "unexpected": 0,
+      "flaky": 2,
+      "skipped": 0
+    },
+    "duration": 1100370.9560546875,
+    "projectNames": [
+      "chromium",
+      "firefox",
+      "webkit"
+    ],
+    "tests": [
+      {
+        "title": "API returns 100 posts",
+        "project": "chromium",
+        "duration": 997,
+        "outcome": "expected"
+      },
+      {
+        "title": "API returns 100 posts",
+        "project": "firefox",
+        "duration": 1321,
+        "outcome": "expected"
+      },
+      {
+        "title": "API returns 100 posts",
+        "project": "webkit",
+        "duration": 1314,
+        "outcome": "expected"
+      },
+      {
+        "title": "UI renders all cards",
+        "project": "chromium",
+        "duration": 574,
+        "outcome": "expected"
+      },
+      {
+        "title": "UI renders all cards",
+        "project": "firefox",
+        "duration": 1077,
+        "outcome": "expected"
+      },
+      {
+        "title": "UI renders all cards",
+        "project": "webkit",
+        "duration": 1081,
+        "outcome": "expected"
+      },
+      {
+        "title": "Card titles match API data",
+        "project": "chromium",
+        "duration": 933,
+        "outcome": "expected"
+      },
+      {
+        "title": "Card titles match API data",
+        "project": "firefox",
+        "duration": 1694,
+        "outcome": "expected"
+      },
+      {
+        "title": "Card titles match API data",
+        "project": "webkit",
+        "duration": 1736,
+        "outcome": "expected"
+      },
+      {
+        "title": "Card bodies match API data",
+        "project": "chromium",
+        "duration": 846,
+        "outcome": "expected"
+      },
+      {
+        "title": "Card bodies match API data",
+        "project": "firefox",
+        "duration": 1161,
+        "outcome": "expected"
+      },
+      {
+        "title": "Card bodies match API data",
+        "project": "webkit",
+        "duration": 1619,
+        "outcome": "expected"
+      },
+      {
+        "title": "Empty tracker shows headers, no entries and a zero total",
+        "project": "chromium",
+        "duration": 570,
+        "outcome": "expected"
+      },
+      {
+        "title": "Empty tracker shows headers, no entries and a zero total",
+        "project": "firefox",
+        "duration": 1301,
+        "outcome": "expected"
+      },
+      {
+        "title": "Empty tracker shows headers, no entries and a zero total",
+        "project": "webkit",
+        "duration": 934,
+        "outcome": "expected"
+      },
+      {
+        "title": "New entry starts with default values",
+        "project": "chromium",
+        "duration": 617,
+        "outcome": "expected"
+      },
+      {
+        "title": "New entry starts with default values",
+        "project": "firefox",
+        "duration": 740,
+        "outcome": "expected"
+      },
+      {
+        "title": "New entry starts with default values",
+        "project": "webkit",
+        "duration": 949,
+        "outcome": "expected"
+      },
+      {
+        "title": "Income entry increases the total",
+        "project": "chromium",
+        "duration": 511,
+        "outcome": "expected"
+      },
+      {
+        "title": "Income entry increases the total",
+        "project": "firefox",
+        "duration": 719,
+        "outcome": "expected"
+      },
+      {
+        "title": "Income entry increases the total",
+        "project": "webkit",
+        "duration": 1199,
+        "outcome": "expected"
+      },
+      {
+        "title": "Expense entry decreases the total",
+        "project": "chromium",
+        "duration": 409,
+        "outcome": "expected"
+      },
+      {
+        "title": "Expense entry decreases the total",
+        "project": "firefox",
+        "duration": 1182,
+        "outcome": "expected"
+      },
+      {
+        "title": "Expense entry decreases the total",
+        "project": "webkit",
+        "duration": 1168,
+        "outcome": "expected"
+      },
+      {
+        "title": "Total sums mixed income and expense entries",
+        "project": "chromium",
+        "duration": 507,
+        "outcome": "expected"
+      },
+      {
+        "title": "Total sums mixed income and expense entries",
+        "project": "firefox",
+        "duration": 999,
+        "outcome": "expected"
+      },
+      {
+        "title": "Total sums mixed income and expense entries",
+        "project": "webkit",
+        "duration": 1557,
+        "outcome": "expected"
+      },
+      {
+        "title": "Deleting an entry recalculates the total",
+        "project": "chromium",
+        "duration": 518,
+        "outcome": "expected"
+      },
+      {
+        "title": "Deleting an entry recalculates the total",
+        "project": "firefox",
+        "duration": 1390,
+        "outcome": "expected"
+      },
+      {
+        "title": "Deleting an entry recalculates the total",
+        "project": "webkit",
+        "duration": 1516,
+        "outcome": "expected"
+      },
+      {
+        "title": "Entries persist after reload",
+        "project": "chromium",
+        "duration": 1079,
+        "outcome": "expected"
+      },
+      {
+        "title": "Entries persist after reload",
+        "project": "firefox",
+        "duration": 1025,
+        "outcome": "expected"
+      },
+      {
+        "title": "Entries persist after reload",
+        "project": "webkit",
+        "duration": 1295,
+        "outcome": "expected"
+      },
+      {
+        "title": "Decimal amounts are summed without floating point noise",
+        "project": "chromium",
+        "duration": 627,
+        "outcome": "expected"
+      },
+      {
+        "title": "Decimal amounts are summed without floating point noise",
+        "project": "firefox",
+        "duration": 805,
+        "outcome": "expected"
+      },
+      {
+        "title": "Decimal amounts are summed without floating point noise",
+        "project": "webkit",
+        "duration": 1244,
+        "outcome": "expected"
+      },
+      {
+        "title": "Large amounts are formatted with separators and rounded to cents",
+        "project": "chromium",
+        "duration": 378,
+        "outcome": "expected"
+      },
+      {
+        "title": "Large amounts are formatted with separators and rounded to cents",
+        "project": "firefox",
+        "duration": 714,
+        "outcome": "expected"
+      },
+      {
+        "title": "Large amounts are formatted with separators and rounded to cents",
+        "project": "webkit",
+        "duration": 921,
+        "outcome": "expected"
+      },
+      {
+        "title": "Switching an entry from income to expense flips the total",
+        "project": "chromium",
+        "duration": 342,
+        "outcome": "expected"
+      },
+      {
+        "title": "Switching an entry from income to expense flips the total",
+        "project": "firefox",
+        "duration": 903,
+        "outcome": "expected"
+      },
+      {
+        "title": "Switching an entry from income to expense flips the total",
+        "project": "webkit",
+        "duration": 961,
+        "outcome": "expected"
+      },
+      {
+        "title": "Deleting every entry resets the total and storage",
+        "project": "chromium",
+        "duration": 533,
+        "outcome": "expected"
+      },
+      {
+        "title": "Deleting every entry resets the total and storage",
+        "project": "firefox",
+        "duration": 1517,
+        "outcome": "expected"
+      },
+      {
+        "title": "Deleting every entry resets the total and storage",
+        "project": "webkit",
+        "duration": 1437,
+        "outcome": "expected"
+      },
+      {
+        "title": "Entry can be added and priced using the keyboard",
+        "project": "chromium",
+        "duration": 374,
+        "outcome": "expected"
+      },
+      {
+        "title": "Entry can be added and priced using the keyboard",
+        "project": "firefox",
+        "duration": 704,
+        "outcome": "expected"
+      },
+      {
+        "title": "Entry can be added and priced using the keyboard",
+        "project": "webkit",
+        "duration": 777,
+        "outcome": "expected"
+      },
+      {
+        "title": "Tracker works on a mobile viewport",
+        "project": "chromium",
+        "duration": 341,
+        "outcome": "expected"
+      },
+      {
+        "title": "Tracker works on a mobile viewport",
+        "project": "firefox",
+        "duration": 841,
+        "outcome": "expected"
+      },
+      {
+        "title": "Tracker works on a mobile viewport",
+        "project": "webkit",
+        "duration": 751,
+        "outcome": "expected"
+      },
+      {
+        "title": "Non-numeric text cannot be typed into the amount",
+        "project": "chromium",
+        "duration": 428,
+        "outcome": "expected"
+      },
+      {
+        "title": "Non-numeric text cannot be typed into the amount",
+        "project": "firefox",
+        "duration": 917,
+        "outcome": "expected"
+      },
+      {
+        "title": "Non-numeric text cannot be typed into the amount",
+        "project": "webkit",
+        "duration": 902,
+        "outcome": "expected"
+      },
+      {
+        "title": "Cleared amount counts as zero and reloads as 0",
+        "project": "chromium",
+        "duration": 509,
+        "outcome": "expected"
+      },
+      {
+        "title": "Cleared amount counts as zero and reloads as 0",
+        "project": "firefox",
+        "duration": 802,
+        "outcome": "expected"
+      },
+      {
+        "title": "Cleared amount counts as zero and reloads as 0",
+        "project": "webkit",
+        "duration": 1036,
+        "outcome": "expected"
+      },
+      {
+        "title": "Negative income amount is accepted",
+        "project": "chromium",
+        "duration": 409,
+        "outcome": "expected"
+      },
+      {
+        "title": "Negative income amount is accepted",
+        "project": "firefox",
+        "duration": 1571,
+        "outcome": "expected"
+      },
+      {
+        "title": "Negative income amount is accepted",
+        "project": "webkit",
+        "duration": 900,
+        "outcome": "expected"
+      },
+      {
+        "title": "Untouched new entry is not saved across reload",
+        "project": "chromium",
+        "duration": 473,
+        "outcome": "expected"
+      },
+      {
+        "title": "Untouched new entry is not saved across reload",
+        "project": "firefox",
+        "duration": 1850,
+        "outcome": "expected"
+      },
+      {
+        "title": "Untouched new entry is not saved across reload",
+        "project": "webkit",
+        "duration": 1032,
+        "outcome": "expected"
+      },
+      {
+        "title": "Corrupted saved data throws but leaves the tracker usable",
+        "project": "chromium",
+        "duration": 877,
+        "outcome": "expected"
+      },
+      {
+        "title": "Corrupted saved data throws but leaves the tracker usable",
+        "project": "firefox",
+        "duration": 1539,
+        "outcome": "expected"
+      },
+      {
+        "title": "Corrupted saved data throws but leaves the tracker usable",
+        "project": "webkit",
+        "duration": 936,
+        "outcome": "expected"
+      },
+      {
+        "title": "First iframe loads with the registration countdown",
+        "project": "chromium",
+        "duration": 963,
+        "outcome": "expected"
+      },
+      {
+        "title": "First iframe loads with the registration countdown",
+        "project": "firefox",
+        "duration": 662,
+        "outcome": "expected"
+      },
+      {
+        "title": "First iframe loads with the registration countdown",
+        "project": "webkit",
+        "duration": 876,
+        "outcome": "expected"
+      },
+      {
+        "title": "Countdown ticks down every second",
+        "project": "chromium",
+        "duration": 3351,
+        "outcome": "expected"
+      },
+      {
+        "title": "Countdown ticks down every second",
+        "project": "firefox",
+        "duration": 3660,
+        "outcome": "expected"
+      },
+      {
+        "title": "Countdown ticks down every second",
+        "project": "webkit",
+        "duration": 3735,
+        "outcome": "expected"
+      },
+      {
+        "title": "Countdown reaches 53 seconds remaining",
+        "project": "chromium",
+        "duration": 8346,
+        "outcome": "expected"
+      },
+      {
+        "title": "Countdown reaches 53 seconds remaining",
+        "project": "firefox",
+        "duration": 8697,
+        "outcome": "expected"
+      },
+      {
+        "title": "Countdown reaches 53 seconds remaining",
+        "project": "webkit",
+        "duration": 8735,
+        "outcome": "expected"
+      },
+      {
+        "title": "Iframe switches to the end-of-journey message",
+        "project": "chromium",
+        "duration": 10842,
+        "outcome": "expected"
+      },
+      {
+        "title": "Iframe switches to the end-of-journey message",
+        "project": "firefox",
+        "duration": 11499,
+        "outcome": "expected"
+      },
+      {
+        "title": "Iframe switches to the end-of-journey message",
+        "project": "webkit",
+        "duration": 11184,
+        "outcome": "expected"
+      },
+      {
+        "title": "Frame document changes while the iframe src attribute does not",
+        "project": "chromium",
+        "duration": 11426,
+        "outcome": "expected"
+      },
+      {
+        "title": "Frame document changes while the iframe src attribute does not",
+        "project": "firefox",
+        "duration": 11501,
+        "outcome": "expected"
+      },
+      {
+        "title": "Frame document changes while the iframe src attribute does not",
+        "project": "webkit",
+        "duration": 11650,
+        "outcome": "expected"
+      },
+      {
+        "title": "Swap still happens after resizing to a mobile viewport",
+        "project": "chromium",
+        "duration": 10685,
+        "outcome": "expected"
+      },
+      {
+        "title": "Swap still happens after resizing to a mobile viewport",
+        "project": "firefox",
+        "duration": 11177,
+        "outcome": "expected"
+      },
+      {
+        "title": "Swap still happens after resizing to a mobile viewport",
+        "project": "webkit",
+        "duration": 11047,
+        "outcome": "expected"
+      },
+      {
+        "title": "Reloading after the swap restarts the countdown",
+        "project": "chromium",
+        "duration": 10986,
+        "outcome": "expected"
+      },
+      {
+        "title": "Reloading after the swap restarts the countdown",
+        "project": "firefox",
+        "duration": 11943,
+        "outcome": "expected"
+      },
+      {
+        "title": "Reloading after the swap restarts the countdown",
+        "project": "webkit",
+        "duration": 11632,
+        "outcome": "expected"
+      },
+      {
+        "title": "End message is not present while the countdown runs",
+        "project": "chromium",
+        "duration": 542,
+        "outcome": "expected"
+      },
+      {
+        "title": "End message is not present while the countdown runs",
+        "project": "firefox",
+        "duration": 986,
+        "outcome": "expected"
+      },
+      {
+        "title": "End message is not present while the countdown runs",
+        "project": "webkit",
+        "duration": 692,
+        "outcome": "expected"
+      },
+      {
+        "title": "Countdown timer no longer exists after the swap",
+        "project": "chromium",
+        "duration": 10695,
+        "outcome": "expected"
+      },
+      {
+        "title": "Countdown timer no longer exists after the swap",
+        "project": "firefox",
+        "duration": 11586,
+        "outcome": "expected"
+      },
+      {
+        "title": "Countdown timer no longer exists after the swap",
+        "project": "webkit",
+        "duration": 11143,
+        "outcome": "expected"
+      },
+      {
+        "title": "Right-click opens the menu at the cursor position",
+        "project": "chromium",
+        "duration": 536,
+        "outcome": "expected"
+      },
+      {
+        "title": "Right-click opens the menu at the cursor position",
+        "project": "firefox",
+        "duration": 708,
+        "outcome": "expected"
+      },
+      {
+        "title": "Right-click opens the menu at the cursor position",
+        "project": "webkit",
+        "duration": 967,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting \"Preview\" reports the item and closes the menu",
+        "project": "chromium",
+        "duration": 491,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting \"Preview\" reports the item and closes the menu",
+        "project": "firefox",
+        "duration": 862,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting \"Preview\" reports the item and closes the menu",
+        "project": "webkit",
+        "duration": 955,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting \"Get Link\" reports the item and closes the menu",
+        "project": "chromium",
+        "duration": 329,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting \"Get Link\" reports the item and closes the menu",
+        "project": "firefox",
+        "duration": 667,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting \"Get Link\" reports the item and closes the menu",
+        "project": "webkit",
+        "duration": 862,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting \"Rename\" reports the item and closes the menu",
+        "project": "chromium",
+        "duration": 289,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting \"Rename\" reports the item and closes the menu",
+        "project": "firefox",
+        "duration": 964,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting \"Rename\" reports the item and closes the menu",
+        "project": "webkit",
+        "duration": 834,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting \"Delete\" reports the item and closes the menu",
+        "project": "chromium",
+        "duration": 296,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting \"Delete\" reports the item and closes the menu",
+        "project": "firefox",
+        "duration": 734,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting \"Delete\" reports the item and closes the menu",
+        "project": "webkit",
+        "duration": 994,
+        "outcome": "flaky"
+      },
+      {
+        "title": "Selecting \"Settings\" reports the item and closes the menu",
+        "project": "chromium",
+        "duration": 295,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting \"Settings\" reports the item and closes the menu",
+        "project": "firefox",
+        "duration": 600,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting \"Settings\" reports the item and closes the menu",
+        "project": "webkit",
+        "duration": 945,
+        "outcome": "expected"
+      },
+      {
+        "title": "Hovering Share reveals the share submenu",
+        "project": "chromium",
+        "duration": 592,
+        "outcome": "expected"
+      },
+      {
+        "title": "Hovering Share reveals the share submenu",
+        "project": "firefox",
+        "duration": 1162,
+        "outcome": "expected"
+      },
+      {
+        "title": "Hovering Share reveals the share submenu",
+        "project": "webkit",
+        "duration": 1117,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting nested share item \"Twitter\"",
+        "project": "chromium",
+        "duration": 394,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting nested share item \"Twitter\"",
+        "project": "firefox",
+        "duration": 624,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting nested share item \"Twitter\"",
+        "project": "webkit",
+        "duration": 1078,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting nested share item \"Instagram\"",
+        "project": "chromium",
+        "duration": 640,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting nested share item \"Instagram\"",
+        "project": "firefox",
+        "duration": 1241,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting nested share item \"Instagram\"",
+        "project": "webkit",
+        "duration": 1035,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting nested share item \"Dribble\"",
+        "project": "chromium",
+        "duration": 396,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting nested share item \"Dribble\"",
+        "project": "firefox",
+        "duration": 766,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting nested share item \"Dribble\"",
+        "project": "webkit",
+        "duration": 1165,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting nested share item \"Telegram\"",
+        "project": "chromium",
+        "duration": 408,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting nested share item \"Telegram\"",
+        "project": "firefox",
+        "duration": 773,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting nested share item \"Telegram\"",
+        "project": "webkit",
+        "duration": 981,
+        "outcome": "expected"
+      },
+      {
+        "title": "Repeated right-clicks move the menu to the latest position",
+        "project": "chromium",
+        "duration": 459,
+        "outcome": "expected"
+      },
+      {
+        "title": "Repeated right-clicks move the menu to the latest position",
+        "project": "firefox",
+        "duration": 673,
+        "outcome": "expected"
+      },
+      {
+        "title": "Repeated right-clicks move the menu to the latest position",
+        "project": "webkit",
+        "duration": 679,
+        "outcome": "expected"
+      },
+      {
+        "title": "Menu is kept inside the viewport near the bottom-right corner",
+        "project": "chromium",
+        "duration": 292,
+        "outcome": "expected"
+      },
+      {
+        "title": "Menu is kept inside the viewport near the bottom-right corner",
+        "project": "firefox",
+        "duration": 646,
+        "outcome": "expected"
+      },
+      {
+        "title": "Menu is kept inside the viewport near the bottom-right corner",
+        "project": "webkit",
+        "duration": 776,
+        "outcome": "expected"
+      },
+      {
+        "title": "Menu adapts to a resized (mobile) viewport",
+        "project": "chromium",
+        "duration": 292,
+        "outcome": "expected"
+      },
+      {
+        "title": "Menu adapts to a resized (mobile) viewport",
+        "project": "firefox",
+        "duration": 721,
+        "outcome": "expected"
+      },
+      {
+        "title": "Menu adapts to a resized (mobile) viewport",
+        "project": "webkit",
+        "duration": 793,
+        "outcome": "expected"
+      },
+      {
+        "title": "Menu can be reopened after selecting an item",
+        "project": "chromium",
+        "duration": 342,
+        "outcome": "expected"
+      },
+      {
+        "title": "Menu can be reopened after selecting an item",
+        "project": "firefox",
+        "duration": 699,
+        "outcome": "expected"
+      },
+      {
+        "title": "Menu can be reopened after selecting an item",
+        "project": "webkit",
+        "duration": 1001,
+        "outcome": "expected"
+      },
+      {
+        "title": "Menu is hidden on page load",
+        "project": "chromium",
+        "duration": 339,
+        "outcome": "expected"
+      },
+      {
+        "title": "Menu is hidden on page load",
+        "project": "firefox",
+        "duration": 770,
+        "outcome": "expected"
+      },
+      {
+        "title": "Menu is hidden on page load",
+        "project": "webkit",
+        "duration": 819,
+        "outcome": "expected"
+      },
+      {
+        "title": "Left-click does not open the menu",
+        "project": "chromium",
+        "duration": 261,
+        "outcome": "expected"
+      },
+      {
+        "title": "Left-click does not open the menu",
+        "project": "firefox",
+        "duration": 634,
+        "outcome": "expected"
+      },
+      {
+        "title": "Left-click does not open the menu",
+        "project": "webkit",
+        "duration": 706,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking outside dismisses the menu without a selection",
+        "project": "chromium",
+        "duration": 380,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking outside dismisses the menu without a selection",
+        "project": "firefox",
+        "duration": 735,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking outside dismisses the menu without a selection",
+        "project": "webkit",
+        "duration": 704,
+        "outcome": "expected"
+      },
+      {
+        "title": "Escape key does not dismiss the menu",
+        "project": "chromium",
+        "duration": 302,
+        "outcome": "expected"
+      },
+      {
+        "title": "Escape key does not dismiss the menu",
+        "project": "firefox",
+        "duration": 1369,
+        "outcome": "expected"
+      },
+      {
+        "title": "Escape key does not dismiss the menu",
+        "project": "webkit",
+        "duration": 818,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking the Share parent closes the menu without a selection",
+        "project": "chromium",
+        "duration": 329,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking the Share parent closes the menu without a selection",
+        "project": "firefox",
+        "duration": 610,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking the Share parent closes the menu without a selection",
+        "project": "webkit",
+        "duration": 872,
+        "outcome": "expected"
+      },
+      {
+        "title": "Share submenu stays collapsed until Share is hovered",
+        "project": "chromium",
+        "duration": 268,
+        "outcome": "expected"
+      },
+      {
+        "title": "Share submenu stays collapsed until Share is hovered",
+        "project": "firefox",
+        "duration": 785,
+        "outcome": "expected"
+      },
+      {
+        "title": "Share submenu stays collapsed until Share is hovered",
+        "project": "webkit",
+        "duration": 749,
+        "outcome": "expected"
+      },
+      {
+        "title": "Link starts hidden below the scroll container fold",
+        "project": "chromium",
+        "duration": 426,
+        "outcome": "expected"
+      },
+      {
+        "title": "Link starts hidden below the scroll container fold",
+        "project": "firefox",
+        "duration": 569,
+        "outcome": "expected"
+      },
+      {
+        "title": "Link starts hidden below the scroll container fold",
+        "project": "webkit",
+        "duration": 1081,
+        "outcome": "expected"
+      },
+      {
+        "title": "Scrolling the container with the mouse wheel reveals the link",
+        "project": "chromium",
+        "duration": 364,
+        "outcome": "expected"
+      },
+      {
+        "title": "Scrolling the container with the mouse wheel reveals the link",
+        "project": "firefox",
+        "duration": 759,
+        "outcome": "expected"
+      },
+      {
+        "title": "Scrolling the container with the mouse wheel reveals the link",
+        "project": "webkit",
+        "duration": 1130,
+        "outcome": "expected"
+      },
+      {
+        "title": "Scroll into view and click shows the success message",
+        "project": "chromium",
+        "duration": 368,
+        "outcome": "expected"
+      },
+      {
+        "title": "Scroll into view and click shows the success message",
+        "project": "firefox",
+        "duration": 694,
+        "outcome": "expected"
+      },
+      {
+        "title": "Scroll into view and click shows the success message",
+        "project": "webkit",
+        "duration": 887,
+        "outcome": "expected"
+      },
+      {
+        "title": "Link can be found and activated with the keyboard only",
+        "project": "chromium",
+        "duration": 348,
+        "outcome": "expected"
+      },
+      {
+        "title": "Link can be found and activated with the keyboard only",
+        "project": "firefox",
+        "duration": 1021,
+        "outcome": "expected"
+      },
+      {
+        "title": "Link can be found and activated with the keyboard only",
+        "project": "webkit",
+        "duration": 766,
+        "outcome": "expected"
+      },
+      {
+        "title": "Double-clicking the link keeps the success message",
+        "project": "chromium",
+        "duration": 386,
+        "outcome": "expected"
+      },
+      {
+        "title": "Double-clicking the link keeps the success message",
+        "project": "firefox",
+        "duration": 701,
+        "outcome": "expected"
+      },
+      {
+        "title": "Double-clicking the link keeps the success message",
+        "project": "webkit",
+        "duration": 989,
+        "outcome": "expected"
+      },
+      {
+        "title": "Link is hidden and reachable at a mobile viewport",
+        "project": "chromium",
+        "duration": 401,
+        "outcome": "expected"
+      },
+      {
+        "title": "Link is hidden and reachable at a mobile viewport",
+        "project": "firefox",
+        "duration": 802,
+        "outcome": "expected"
+      },
+      {
+        "title": "Link is hidden and reachable at a mobile viewport",
+        "project": "webkit",
+        "duration": 988,
+        "outcome": "expected"
+      },
+      {
+        "title": "A short scroll is not enough to reveal the link",
+        "project": "chromium",
+        "duration": 429,
+        "outcome": "expected"
+      },
+      {
+        "title": "A short scroll is not enough to reveal the link",
+        "project": "firefox",
+        "duration": 768,
+        "outcome": "expected"
+      },
+      {
+        "title": "A short scroll is not enough to reveal the link",
+        "project": "webkit",
+        "duration": 946,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking where the link sits before scrolling does nothing",
+        "project": "chromium",
+        "duration": 278,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking where the link sits before scrolling does nothing",
+        "project": "firefox",
+        "duration": 1299,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking where the link sits before scrolling does nothing",
+        "project": "webkit",
+        "duration": 786,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking the instruction text does not complete the mission",
+        "project": "chromium",
+        "duration": 259,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking the instruction text does not complete the mission",
+        "project": "firefox",
+        "duration": 679,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking the instruction text does not complete the mission",
+        "project": "webkit",
+        "duration": 787,
+        "outcome": "expected"
+      },
+      {
+        "title": "Revealing the link without clicking does not change the message",
+        "project": "chromium",
+        "duration": 309,
+        "outcome": "expected"
+      },
+      {
+        "title": "Revealing the link without clicking does not change the message",
+        "project": "firefox",
+        "duration": 742,
+        "outcome": "expected"
+      },
+      {
+        "title": "Revealing the link without clicking does not change the message",
+        "project": "webkit",
+        "duration": 1059,
+        "outcome": "expected"
+      },
+      {
+        "title": "Page shows the download prompt and button",
+        "project": "chromium",
+        "duration": 332,
+        "outcome": "expected"
+      },
+      {
+        "title": "Page shows the download prompt and button",
+        "project": "firefox",
+        "duration": 710,
+        "outcome": "expected"
+      },
+      {
+        "title": "Page shows the download prompt and button",
+        "project": "webkit",
+        "duration": 753,
+        "outcome": "expected"
+      },
+      {
+        "title": "Download link points to the sample PDF",
+        "project": "chromium",
+        "duration": 257,
+        "outcome": "expected"
+      },
+      {
+        "title": "Download link points to the sample PDF",
+        "project": "firefox",
+        "duration": 838,
+        "outcome": "expected"
+      },
+      {
+        "title": "Download link points to the sample PDF",
+        "project": "webkit",
+        "duration": 665,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking Download saves sample.pdf",
+        "project": "chromium",
+        "duration": 461,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking Download saves sample.pdf",
+        "project": "firefox",
+        "duration": 1223,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking Download saves sample.pdf",
+        "project": "webkit",
+        "duration": 1039,
+        "outcome": "expected"
+      },
+      {
+        "title": "Downloading keeps the user on the same page",
+        "project": "chromium",
+        "duration": 354,
+        "outcome": "expected"
+      },
+      {
+        "title": "Downloading keeps the user on the same page",
+        "project": "firefox",
+        "duration": 737,
+        "outcome": "expected"
+      },
+      {
+        "title": "Downloading keeps the user on the same page",
+        "project": "webkit",
+        "duration": 909,
+        "outcome": "expected"
+      },
+      {
+        "title": "Download works using the keyboard only",
+        "project": "chromium",
+        "duration": 286,
+        "outcome": "expected"
+      },
+      {
+        "title": "Download works using the keyboard only",
+        "project": "firefox",
+        "duration": 963,
+        "outcome": "expected"
+      },
+      {
+        "title": "Download works using the keyboard only",
+        "project": "webkit",
+        "duration": 732,
+        "outcome": "expected"
+      },
+      {
+        "title": "Repeated downloads each produce an identical file",
+        "project": "chromium",
+        "duration": 913,
+        "outcome": "expected"
+      },
+      {
+        "title": "Repeated downloads each produce an identical file",
+        "project": "firefox",
+        "duration": 1526,
+        "outcome": "expected"
+      },
+      {
+        "title": "Repeated downloads each produce an identical file",
+        "project": "webkit",
+        "duration": 1569,
+        "outcome": "expected"
+      },
+      {
+        "title": "Rapid double click triggers two downloads",
+        "project": "chromium",
+        "duration": 471,
+        "outcome": "expected"
+      },
+      {
+        "title": "Rapid double click triggers two downloads",
+        "project": "firefox",
+        "duration": 1130,
+        "outcome": "expected"
+      },
+      {
+        "title": "Rapid double click triggers two downloads",
+        "project": "webkit",
+        "duration": 1009,
+        "outcome": "expected"
+      },
+      {
+        "title": "Download works on a mobile-sized viewport",
+        "project": "chromium",
+        "duration": 309,
+        "outcome": "expected"
+      },
+      {
+        "title": "Download works on a mobile-sized viewport",
+        "project": "firefox",
+        "duration": 1581,
+        "outcome": "expected"
+      },
+      {
+        "title": "Download works on a mobile-sized viewport",
+        "project": "webkit",
+        "duration": 759,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking the prompt text does not start a download",
+        "project": "chromium",
+        "duration": 363,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking the prompt text does not start a download",
+        "project": "firefox",
+        "duration": 1005,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking the prompt text does not start a download",
+        "project": "webkit",
+        "duration": 986,
+        "outcome": "expected"
+      },
+      {
+        "title": "Toggle opens the main menu",
+        "project": "chromium",
+        "duration": 786,
+        "outcome": "expected"
+      },
+      {
+        "title": "Toggle opens the main menu",
+        "project": "firefox",
+        "duration": 887,
+        "outcome": "expected"
+      },
+      {
+        "title": "Toggle opens the main menu",
+        "project": "webkit",
+        "duration": 1444,
+        "outcome": "expected"
+      },
+      {
+        "title": "Settings opens the tutorial submenu",
+        "project": "chromium",
+        "duration": 1306,
+        "outcome": "expected"
+      },
+      {
+        "title": "Settings opens the tutorial submenu",
+        "project": "firefox",
+        "duration": 1650,
+        "outcome": "expected"
+      },
+      {
+        "title": "Settings opens the tutorial submenu",
+        "project": "webkit",
+        "duration": 1935,
+        "outcome": "expected"
+      },
+      {
+        "title": "Animals opens the animals submenu",
+        "project": "chromium",
+        "duration": 1259,
+        "outcome": "expected"
+      },
+      {
+        "title": "Animals opens the animals submenu",
+        "project": "firefox",
+        "duration": 1599,
+        "outcome": "expected"
+      },
+      {
+        "title": "Animals opens the animals submenu",
+        "project": "webkit",
+        "duration": 1898,
+        "outcome": "expected"
+      },
+      {
+        "title": "Back from Settings returns to the main menu",
+        "project": "chromium",
+        "duration": 2216,
+        "outcome": "expected"
+      },
+      {
+        "title": "Back from Settings returns to the main menu",
+        "project": "firefox",
+        "duration": 2536,
+        "outcome": "expected"
+      },
+      {
+        "title": "Back from Settings returns to the main menu",
+        "project": "webkit",
+        "duration": 2580,
+        "outcome": "expected"
+      },
+      {
+        "title": "Back from Animals returns to the main menu",
+        "project": "chromium",
+        "duration": 2356,
+        "outcome": "expected"
+      },
+      {
+        "title": "Back from Animals returns to the main menu",
+        "project": "firefox",
+        "duration": 2727,
+        "outcome": "expected"
+      },
+      {
+        "title": "Back from Animals returns to the main menu",
+        "project": "webkit",
+        "duration": 2189,
+        "outcome": "expected"
+      },
+      {
+        "title": "Toggle closes an open dropdown",
+        "project": "chromium",
+        "duration": 463,
+        "outcome": "expected"
+      },
+      {
+        "title": "Toggle closes an open dropdown",
+        "project": "firefox",
+        "duration": 804,
+        "outcome": "expected"
+      },
+      {
+        "title": "Toggle closes an open dropdown",
+        "project": "webkit",
+        "duration": 1059,
+        "outcome": "expected"
+      },
+      {
+        "title": "Walking every level in sequence keeps menus consistent",
+        "project": "chromium",
+        "duration": 3908,
+        "outcome": "expected"
+      },
+      {
+        "title": "Walking every level in sequence keeps menus consistent",
+        "project": "firefox",
+        "duration": 4361,
+        "outcome": "expected"
+      },
+      {
+        "title": "Walking every level in sequence keeps menus consistent",
+        "project": "webkit",
+        "duration": 4806,
+        "outcome": "expected"
+      },
+      {
+        "title": "Rapid toggling ends in the state given by click parity",
+        "project": "chromium",
+        "duration": 513,
+        "outcome": "expected"
+      },
+      {
+        "title": "Rapid toggling ends in the state given by click parity",
+        "project": "firefox",
+        "duration": 869,
+        "outcome": "expected"
+      },
+      {
+        "title": "Rapid toggling ends in the state given by click parity",
+        "project": "webkit",
+        "duration": 1302,
+        "outcome": "expected"
+      },
+      {
+        "title": "Reopening the dropdown resets to the main menu",
+        "project": "chromium",
+        "duration": 541,
+        "outcome": "expected"
+      },
+      {
+        "title": "Reopening the dropdown resets to the main menu",
+        "project": "firefox",
+        "duration": 1245,
+        "outcome": "expected"
+      },
+      {
+        "title": "Reopening the dropdown resets to the main menu",
+        "project": "webkit",
+        "duration": 1324,
+        "outcome": "expected"
+      },
+      {
+        "title": "Dropdown is operable with the keyboard",
+        "project": "chromium",
+        "duration": 1122,
+        "outcome": "expected"
+      },
+      {
+        "title": "Dropdown is operable with the keyboard",
+        "project": "firefox",
+        "duration": 1566,
+        "outcome": "expected"
+      },
+      {
+        "title": "Dropdown is operable with the keyboard",
+        "project": "webkit",
+        "duration": 1732,
+        "outcome": "expected"
+      },
+      {
+        "title": "Dropdown remains usable on a mobile viewport",
+        "project": "chromium",
+        "duration": 427,
+        "outcome": "expected"
+      },
+      {
+        "title": "Dropdown remains usable on a mobile viewport",
+        "project": "firefox",
+        "duration": 880,
+        "outcome": "expected"
+      },
+      {
+        "title": "Dropdown remains usable on a mobile viewport",
+        "project": "webkit",
+        "duration": 847,
+        "outcome": "expected"
+      },
+      {
+        "title": "Other navbar icons do not open a dropdown",
+        "project": "chromium",
+        "duration": 384,
+        "outcome": "expected"
+      },
+      {
+        "title": "Other navbar icons do not open a dropdown",
+        "project": "firefox",
+        "duration": 885,
+        "outcome": "expected"
+      },
+      {
+        "title": "Other navbar icons do not open a dropdown",
+        "project": "webkit",
+        "duration": 1316,
+        "outcome": "expected"
+      },
+      {
+        "title": "Escape key does not close the dropdown",
+        "project": "chromium",
+        "duration": 361,
+        "outcome": "expected"
+      },
+      {
+        "title": "Escape key does not close the dropdown",
+        "project": "firefox",
+        "duration": 696,
+        "outcome": "expected"
+      },
+      {
+        "title": "Escape key does not close the dropdown",
+        "project": "webkit",
+        "duration": 1083,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking outside does not close the dropdown",
+        "project": "chromium",
+        "duration": 336,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking outside does not close the dropdown",
+        "project": "firefox",
+        "duration": 693,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking outside does not close the dropdown",
+        "project": "webkit",
+        "duration": 972,
+        "outcome": "expected"
+      },
+      {
+        "title": "\"My Profile\" has no submenu",
+        "project": "chromium",
+        "duration": 646,
+        "outcome": "expected"
+      },
+      {
+        "title": "\"My Profile\" has no submenu",
+        "project": "firefox",
+        "duration": 889,
+        "outcome": "expected"
+      },
+      {
+        "title": "\"My Profile\" has no submenu",
+        "project": "webkit",
+        "duration": 1200,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting a leaf item leaves an empty panel",
+        "project": "chromium",
+        "duration": 2059,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting a leaf item leaves an empty panel",
+        "project": "firefox",
+        "duration": 2470,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting a leaf item leaves an empty panel",
+        "project": "webkit",
+        "duration": 2834,
+        "outcome": "expected"
+      },
+      {
+        "title": "Table shows the expected column headers",
+        "project": "chromium",
+        "duration": 768,
+        "outcome": "expected"
+      },
+      {
+        "title": "Table shows the expected column headers",
+        "project": "firefox",
+        "duration": 884,
+        "outcome": "expected"
+      },
+      {
+        "title": "Table shows the expected column headers",
+        "project": "webkit",
+        "duration": 873,
+        "outcome": "expected"
+      },
+      {
+        "title": "Table loads one row per superhero",
+        "project": "chromium",
+        "duration": 498,
+        "outcome": "expected"
+      },
+      {
+        "title": "Table loads one row per superhero",
+        "project": "firefox",
+        "duration": 957,
+        "outcome": "expected"
+      },
+      {
+        "title": "Table loads one row per superhero",
+        "project": "webkit",
+        "duration": 947,
+        "outcome": "expected"
+      },
+      {
+        "title": "Spider-Man's real name is Peter Parker",
+        "project": "chromium",
+        "duration": 525,
+        "outcome": "expected"
+      },
+      {
+        "title": "Spider-Man's real name is Peter Parker",
+        "project": "firefox",
+        "duration": 1848,
+        "outcome": "expected"
+      },
+      {
+        "title": "Spider-Man's real name is Peter Parker",
+        "project": "webkit",
+        "duration": 1085,
+        "outcome": "expected"
+      },
+      {
+        "title": "Every superhero row shows the matching email and real name",
+        "project": "chromium",
+        "duration": 495,
+        "outcome": "expected"
+      },
+      {
+        "title": "Every superhero row shows the matching email and real name",
+        "project": "firefox",
+        "duration": 1133,
+        "outcome": "expected"
+      },
+      {
+        "title": "Every superhero row shows the matching email and real name",
+        "project": "webkit",
+        "duration": 1035,
+        "outcome": "expected"
+      },
+      {
+        "title": "Every superhero has Active status",
+        "project": "chromium",
+        "duration": 547,
+        "outcome": "expected"
+      },
+      {
+        "title": "Every superhero has Active status",
+        "project": "firefox",
+        "duration": 942,
+        "outcome": "expected"
+      },
+      {
+        "title": "Every superhero has Active status",
+        "project": "webkit",
+        "duration": 1010,
+        "outcome": "expected"
+      },
+      {
+        "title": "Row order is shuffled between page loads",
+        "project": "chromium",
+        "duration": 802,
+        "outcome": "expected"
+      },
+      {
+        "title": "Row order is shuffled between page loads",
+        "project": "firefox",
+        "duration": 1640,
+        "outcome": "expected"
+      },
+      {
+        "title": "Row order is shuffled between page loads",
+        "project": "webkit",
+        "duration": 1453,
+        "outcome": "expected"
+      },
+      {
+        "title": "Real name lookup is stable after reload",
+        "project": "chromium",
+        "duration": 616,
+        "outcome": "expected"
+      },
+      {
+        "title": "Real name lookup is stable after reload",
+        "project": "firefox",
+        "duration": 1300,
+        "outcome": "expected"
+      },
+      {
+        "title": "Real name lookup is stable after reload",
+        "project": "webkit",
+        "duration": 1075,
+        "outcome": "expected"
+      },
+      {
+        "title": "Every superhero avatar image loads",
+        "project": "chromium",
+        "duration": 534,
+        "outcome": "expected"
+      },
+      {
+        "title": "Every superhero avatar image loads",
+        "project": "firefox",
+        "duration": 1100,
+        "outcome": "expected"
+      },
+      {
+        "title": "Every superhero avatar image loads",
+        "project": "webkit",
+        "duration": 1221,
+        "outcome": "expected"
+      },
+      {
+        "title": "Table is usable on a mobile viewport",
+        "project": "chromium",
+        "duration": 611,
+        "outcome": "expected"
+      },
+      {
+        "title": "Table is usable on a mobile viewport",
+        "project": "firefox",
+        "duration": 1127,
+        "outcome": "expected"
+      },
+      {
+        "title": "Table is usable on a mobile viewport",
+        "project": "webkit",
+        "duration": 954,
+        "outcome": "expected"
+      },
+      {
+        "title": "Unknown superhero is not listed",
+        "project": "chromium",
+        "duration": 549,
+        "outcome": "expected"
+      },
+      {
+        "title": "Unknown superhero is not listed",
+        "project": "firefox",
+        "duration": 1156,
+        "outcome": "expected"
+      },
+      {
+        "title": "Unknown superhero is not listed",
+        "project": "webkit",
+        "duration": 819,
+        "outcome": "expected"
+      },
+      {
+        "title": "Superhero names are not duplicated",
+        "project": "chromium",
+        "duration": 538,
+        "outcome": "expected"
+      },
+      {
+        "title": "Superhero names are not duplicated",
+        "project": "firefox",
+        "duration": 1081,
+        "outcome": "expected"
+      },
+      {
+        "title": "Superhero names are not duplicated",
+        "project": "webkit",
+        "duration": 947,
+        "outcome": "expected"
+      },
+      {
+        "title": "Failed data request leaves the table empty",
+        "project": "chromium",
+        "duration": 744,
+        "outcome": "expected"
+      },
+      {
+        "title": "Failed data request leaves the table empty",
+        "project": "firefox",
+        "duration": 1663,
+        "outcome": "expected"
+      },
+      {
+        "title": "Failed data request leaves the table empty",
+        "project": "webkit",
+        "duration": 1109,
+        "outcome": "expected"
+      },
+      {
+        "title": "Empty data response renders no rows",
+        "project": "chromium",
+        "duration": 494,
+        "outcome": "expected"
+      },
+      {
+        "title": "Empty data response renders no rows",
+        "project": "firefox",
+        "duration": 1787,
+        "outcome": "expected"
+      },
+      {
+        "title": "Empty data response renders no rows",
+        "project": "webkit",
+        "duration": 1181,
+        "outcome": "expected"
+      },
+      {
+        "title": "Single-row data response renders exactly that row",
+        "project": "chromium",
+        "duration": 491,
+        "outcome": "expected"
+      },
+      {
+        "title": "Single-row data response renders exactly that row",
+        "project": "firefox",
+        "duration": 1609,
+        "outcome": "expected"
+      },
+      {
+        "title": "Single-row data response renders exactly that row",
+        "project": "webkit",
+        "duration": 1035,
+        "outcome": "expected"
+      },
+      {
+        "title": "Initial state prompts the user to click the button",
+        "project": "chromium",
+        "duration": 532,
+        "outcome": "expected"
+      },
+      {
+        "title": "Initial state prompts the user to click the button",
+        "project": "firefox",
+        "duration": 692,
+        "outcome": "expected"
+      },
+      {
+        "title": "Initial state prompts the user to click the button",
+        "project": "webkit",
+        "duration": 1014,
+        "outcome": "expected"
+      },
+      {
+        "title": "Shows city and country for the current position",
+        "project": "chromium",
+        "duration": 325,
+        "outcome": "expected"
+      },
+      {
+        "title": "Shows city and country for the current position",
+        "project": "firefox",
+        "duration": 779,
+        "outcome": "expected"
+      },
+      {
+        "title": "Shows city and country for the current position",
+        "project": "webkit",
+        "duration": 1066,
+        "outcome": "flaky"
+      },
+      {
+        "title": "Updated position is used on the next request",
+        "project": "chromium",
+        "duration": 426,
+        "outcome": "expected"
+      },
+      {
+        "title": "Updated position is used on the next request",
+        "project": "firefox",
+        "duration": 1026,
+        "outcome": "expected"
+      },
+      {
+        "title": "Updated position is used on the next request",
+        "project": "webkit",
+        "duration": 1060,
+        "outcome": "expected"
+      },
+      {
+        "title": "Get location using the keyboard only",
+        "project": "chromium",
+        "duration": 293,
+        "outcome": "expected"
+      },
+      {
+        "title": "Get location using the keyboard only",
+        "project": "firefox",
+        "duration": 779,
+        "outcome": "expected"
+      },
+      {
+        "title": "Get location using the keyboard only",
+        "project": "webkit",
+        "duration": 6875,
+        "outcome": "expected"
+      },
+      {
+        "title": "Rapid repeated clicks settle on the same location",
+        "project": "chromium",
+        "duration": 313,
+        "outcome": "expected"
+      },
+      {
+        "title": "Rapid repeated clicks settle on the same location",
+        "project": "firefox",
+        "duration": 732,
+        "outcome": "expected"
+      },
+      {
+        "title": "Rapid repeated clicks settle on the same location",
+        "project": "webkit",
+        "duration": 960,
+        "outcome": "expected"
+      },
+      {
+        "title": "Boundary coordinates are passed through unchanged",
+        "project": "chromium",
+        "duration": 381,
+        "outcome": "expected"
+      },
+      {
+        "title": "Boundary coordinates are passed through unchanged",
+        "project": "firefox",
+        "duration": 694,
+        "outcome": "expected"
+      },
+      {
+        "title": "Boundary coordinates are passed through unchanged",
+        "project": "webkit",
+        "duration": 964,
+        "outcome": "expected"
+      },
+      {
+        "title": "Address without a city shows \"undefined\"",
+        "project": "chromium",
+        "duration": 390,
+        "outcome": "expected"
+      },
+      {
+        "title": "Address without a city shows \"undefined\"",
+        "project": "firefox",
+        "duration": 695,
+        "outcome": "expected"
+      },
+      {
+        "title": "Address without a city shows \"undefined\"",
+        "project": "webkit",
+        "duration": 903,
+        "outcome": "expected"
+      },
+      {
+        "title": "Location works on a mobile-sized viewport",
+        "project": "chromium",
+        "duration": 354,
+        "outcome": "expected"
+      },
+      {
+        "title": "Location works on a mobile-sized viewport",
+        "project": "firefox",
+        "duration": 797,
+        "outcome": "expected"
+      },
+      {
+        "title": "Location works on a mobile-sized viewport",
+        "project": "webkit",
+        "duration": 742,
+        "outcome": "expected"
+      },
+      {
+        "title": "Permission not granted shows an allow-access message",
+        "project": "chromium",
+        "duration": 375,
+        "outcome": "expected"
+      },
+      {
+        "title": "Permission not granted shows an allow-access message",
+        "project": "firefox",
+        "duration": 1436,
+        "outcome": "expected"
+      },
+      {
+        "title": "Permission not granted shows an allow-access message",
+        "project": "webkit",
+        "duration": 1042,
+        "outcome": "expected"
+      },
+      {
+        "title": "Permission denied error shows an allow-access message",
+        "project": "chromium",
+        "duration": 330,
+        "outcome": "expected"
+      },
+      {
+        "title": "Permission denied error shows an allow-access message",
+        "project": "firefox",
+        "duration": 1854,
+        "outcome": "expected"
+      },
+      {
+        "title": "Permission denied error shows an allow-access message",
+        "project": "webkit",
+        "duration": 954,
+        "outcome": "expected"
+      },
+      {
+        "title": "Position unavailable error shows an unavailable message",
+        "project": "chromium",
+        "duration": 396,
+        "outcome": "expected"
+      },
+      {
+        "title": "Position unavailable error shows an unavailable message",
+        "project": "firefox",
+        "duration": 829,
+        "outcome": "expected"
+      },
+      {
+        "title": "Position unavailable error shows an unavailable message",
+        "project": "webkit",
+        "duration": 1029,
+        "outcome": "expected"
+      },
+      {
+        "title": "Timeout error shows a timed-out message",
+        "project": "chromium",
+        "duration": 373,
+        "outcome": "expected"
+      },
+      {
+        "title": "Timeout error shows a timed-out message",
+        "project": "firefox",
+        "duration": 833,
+        "outcome": "expected"
+      },
+      {
+        "title": "Timeout error shows a timed-out message",
+        "project": "webkit",
+        "duration": 1023,
+        "outcome": "expected"
+      },
+      {
+        "title": "Missing Geolocation API shows an unsupported message",
+        "project": "chromium",
+        "duration": 446,
+        "outcome": "expected"
+      },
+      {
+        "title": "Missing Geolocation API shows an unsupported message",
+        "project": "firefox",
+        "duration": 1111,
+        "outcome": "expected"
+      },
+      {
+        "title": "Missing Geolocation API shows an unsupported message",
+        "project": "webkit",
+        "duration": 990,
+        "outcome": "expected"
+      },
+      {
+        "title": "Network error leaves the initial prompt",
+        "project": "chromium",
+        "duration": 325,
+        "outcome": "expected"
+      },
+      {
+        "title": "Network error leaves the initial prompt",
+        "project": "firefox",
+        "duration": 678,
+        "outcome": "expected"
+      },
+      {
+        "title": "Network error leaves the initial prompt",
+        "project": "webkit",
+        "duration": 1062,
+        "outcome": "expected"
+      },
+      {
+        "title": "Invalid JSON response leaves the initial prompt",
+        "project": "chromium",
+        "duration": 293,
+        "outcome": "expected"
+      },
+      {
+        "title": "Invalid JSON response leaves the initial prompt",
+        "project": "firefox",
+        "duration": 827,
+        "outcome": "expected"
+      },
+      {
+        "title": "Invalid JSON response leaves the initial prompt",
+        "project": "webkit",
+        "duration": 1031,
+        "outcome": "expected"
+      },
+      {
+        "title": "Outer iframe loads with title",
+        "project": "chromium",
+        "duration": 653,
+        "outcome": "expected"
+      },
+      {
+        "title": "Outer iframe loads with title",
+        "project": "firefox",
+        "duration": 1553,
+        "outcome": "expected"
+      },
+      {
+        "title": "Outer iframe loads with title",
+        "project": "webkit",
+        "duration": 1050,
+        "outcome": "expected"
+      },
+      {
+        "title": "Inner iframe loads with title",
+        "project": "chromium",
+        "duration": 321,
+        "outcome": "expected"
+      },
+      {
+        "title": "Inner iframe loads with title",
+        "project": "firefox",
+        "duration": 963,
+        "outcome": "expected"
+      },
+      {
+        "title": "Inner iframe loads with title",
+        "project": "webkit",
+        "duration": 1070,
+        "outcome": "expected"
+      },
+      {
+        "title": "Click Me link is visible in inner iframe",
+        "project": "chromium",
+        "duration": 311,
+        "outcome": "expected"
+      },
+      {
+        "title": "Click Me link is visible in inner iframe",
+        "project": "firefox",
+        "duration": 979,
+        "outcome": "expected"
+      },
+      {
+        "title": "Click Me link is visible in inner iframe",
+        "project": "webkit",
+        "duration": 877,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicked message hidden before interaction",
+        "project": "chromium",
+        "duration": 307,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicked message hidden before interaction",
+        "project": "firefox",
+        "duration": 845,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicked message hidden before interaction",
+        "project": "webkit",
+        "duration": 752,
+        "outcome": "expected"
+      },
+      {
+        "title": "Click Me shows confirmation message",
+        "project": "chromium",
+        "duration": 374,
+        "outcome": "expected"
+      },
+      {
+        "title": "Click Me shows confirmation message",
+        "project": "firefox",
+        "duration": 1722,
+        "outcome": "expected"
+      },
+      {
+        "title": "Click Me shows confirmation message",
+        "project": "webkit",
+        "duration": 997,
+        "outcome": "expected"
+      },
+      {
+        "title": "Default board shows eight issues across four columns",
+        "project": "chromium",
+        "duration": 502,
+        "outcome": "expected"
+      },
+      {
+        "title": "Default board shows eight issues across four columns",
+        "project": "firefox",
+        "duration": 968,
+        "outcome": "expected"
+      },
+      {
+        "title": "Default board shows eight issues across four columns",
+        "project": "webkit",
+        "duration": 939,
+        "outcome": "expected"
+      },
+      {
+        "title": "Create an issue with every field filled",
+        "project": "chromium",
+        "duration": 446,
+        "outcome": "expected"
+      },
+      {
+        "title": "Create an issue with every field filled",
+        "project": "firefox",
+        "duration": 1273,
+        "outcome": "expected"
+      },
+      {
+        "title": "Create an issue with every field filled",
+        "project": "webkit",
+        "duration": 1230,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking a card opens its details",
+        "project": "chromium",
+        "duration": 494,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking a card opens its details",
+        "project": "firefox",
+        "duration": 951,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking a card opens its details",
+        "project": "webkit",
+        "duration": 1972,
+        "outcome": "expected"
+      },
+      {
+        "title": "Dragging an issue moves it to another column",
+        "project": "chromium",
+        "duration": 485,
+        "outcome": "expected"
+      },
+      {
+        "title": "Dragging an issue moves it to another column",
+        "project": "firefox",
+        "duration": 767,
+        "outcome": "expected"
+      },
+      {
+        "title": "Dragging an issue moves it to another column",
+        "project": "webkit",
+        "duration": 1130,
+        "outcome": "expected"
+      },
+      {
+        "title": "Deleting an issue asks for confirmation then removes it",
+        "project": "chromium",
+        "duration": 371,
+        "outcome": "expected"
+      },
+      {
+        "title": "Deleting an issue asks for confirmation then removes it",
+        "project": "firefox",
+        "duration": 867,
+        "outcome": "expected"
+      },
+      {
+        "title": "Deleting an issue asks for confirmation then removes it",
+        "project": "webkit",
+        "duration": 1370,
+        "outcome": "expected"
+      },
+      {
+        "title": "Filtering by assignee shows only their issues",
+        "project": "chromium",
+        "duration": 282,
+        "outcome": "expected"
+      },
+      {
+        "title": "Filtering by assignee shows only their issues",
+        "project": "firefox",
+        "duration": 962,
+        "outcome": "expected"
+      },
+      {
+        "title": "Filtering by assignee shows only their issues",
+        "project": "webkit",
+        "duration": 747,
+        "outcome": "expected"
+      },
+      {
+        "title": "Filtering by priority and assignee combines both filters",
+        "project": "chromium",
+        "duration": 280,
+        "outcome": "expected"
+      },
+      {
+        "title": "Filtering by priority and assignee combines both filters",
+        "project": "firefox",
+        "duration": 826,
+        "outcome": "expected"
+      },
+      {
+        "title": "Filtering by priority and assignee combines both filters",
+        "project": "webkit",
+        "duration": 792,
+        "outcome": "expected"
+      },
+      {
+        "title": "Board changes persist after reload",
+        "project": "chromium",
+        "duration": 711,
+        "outcome": "expected"
+      },
+      {
+        "title": "Board changes persist after reload",
+        "project": "firefox",
+        "duration": 1643,
+        "outcome": "expected"
+      },
+      {
+        "title": "Board changes persist after reload",
+        "project": "webkit",
+        "duration": 2045,
+        "outcome": "expected"
+      },
+      {
+        "title": "Issue created with only a title uses default values",
+        "project": "chromium",
+        "duration": 383,
+        "outcome": "expected"
+      },
+      {
+        "title": "Issue created with only a title uses default values",
+        "project": "firefox",
+        "duration": 977,
+        "outcome": "expected"
+      },
+      {
+        "title": "Issue created with only a title uses default values",
+        "project": "webkit",
+        "duration": 1234,
+        "outcome": "expected"
+      },
+      {
+        "title": "Title is trimmed and HTML is shown as plain text",
+        "project": "chromium",
+        "duration": 376,
+        "outcome": "expected"
+      },
+      {
+        "title": "Title is trimmed and HTML is shown as plain text",
+        "project": "firefox",
+        "duration": 1410,
+        "outcome": "expected"
+      },
+      {
+        "title": "Title is trimmed and HTML is shown as plain text",
+        "project": "webkit",
+        "duration": 1061,
+        "outcome": "expected"
+      },
+      {
+        "title": "Escape and clicking outside close the dialogs",
+        "project": "chromium",
+        "duration": 453,
+        "outcome": "expected"
+      },
+      {
+        "title": "Escape and clicking outside close the dialogs",
+        "project": "firefox",
+        "duration": 931,
+        "outcome": "expected"
+      },
+      {
+        "title": "Escape and clicking outside close the dialogs",
+        "project": "webkit",
+        "duration": 1345,
+        "outcome": "expected"
+      },
+      {
+        "title": "Dropping an issue into its own column changes nothing",
+        "project": "chromium",
+        "duration": 469,
+        "outcome": "expected"
+      },
+      {
+        "title": "Dropping an issue into its own column changes nothing",
+        "project": "firefox",
+        "duration": 652,
+        "outcome": "expected"
+      },
+      {
+        "title": "Dropping an issue into its own column changes nothing",
+        "project": "webkit",
+        "duration": 1032,
+        "outcome": "expected"
+      },
+      {
+        "title": "Filters with no match show a placeholder in every column",
+        "project": "chromium",
+        "duration": 295,
+        "outcome": "expected"
+      },
+      {
+        "title": "Filters with no match show a placeholder in every column",
+        "project": "firefox",
+        "duration": 681,
+        "outcome": "expected"
+      },
+      {
+        "title": "Filters with no match show a placeholder in every column",
+        "project": "webkit",
+        "duration": 690,
+        "outcome": "expected"
+      },
+      {
+        "title": "Emptying a column shows a No issues placeholder",
+        "project": "chromium",
+        "duration": 418,
+        "outcome": "expected"
+      },
+      {
+        "title": "Emptying a column shows a No issues placeholder",
+        "project": "firefox",
+        "duration": 965,
+        "outcome": "expected"
+      },
+      {
+        "title": "Emptying a column shows a No issues placeholder",
+        "project": "webkit",
+        "duration": 1186,
+        "outcome": "expected"
+      },
+      {
+        "title": "Deleted issue ids are not reused",
+        "project": "chromium",
+        "duration": 393,
+        "outcome": "expected"
+      },
+      {
+        "title": "Deleted issue ids are not reused",
+        "project": "firefox",
+        "duration": 933,
+        "outcome": "expected"
+      },
+      {
+        "title": "Deleted issue ids are not reused",
+        "project": "webkit",
+        "duration": 1287,
+        "outcome": "expected"
+      },
+      {
+        "title": "Issue can be created with the keyboard only",
+        "project": "chromium",
+        "duration": 311,
+        "outcome": "expected"
+      },
+      {
+        "title": "Issue can be created with the keyboard only",
+        "project": "firefox",
+        "duration": 881,
+        "outcome": "expected"
+      },
+      {
+        "title": "Issue can be created with the keyboard only",
+        "project": "webkit",
+        "duration": 829,
+        "outcome": "expected"
+      },
+      {
+        "title": "Board scrolls horizontally inside its container on mobile",
+        "project": "chromium",
+        "duration": 669,
+        "outcome": "expected"
+      },
+      {
+        "title": "Board scrolls horizontally inside its container on mobile",
+        "project": "firefox",
+        "duration": 1344,
+        "outcome": "expected"
+      },
+      {
+        "title": "Board scrolls horizontally inside its container on mobile",
+        "project": "webkit",
+        "duration": 1054,
+        "outcome": "expected"
+      },
+      {
+        "title": "Empty title shows an error and keeps the dialog open",
+        "project": "chromium",
+        "duration": 342,
+        "outcome": "expected"
+      },
+      {
+        "title": "Empty title shows an error and keeps the dialog open",
+        "project": "firefox",
+        "duration": 817,
+        "outcome": "expected"
+      },
+      {
+        "title": "Empty title shows an error and keeps the dialog open",
+        "project": "webkit",
+        "duration": 1075,
+        "outcome": "expected"
+      },
+      {
+        "title": "Whitespace-only title is rejected",
+        "project": "chromium",
+        "duration": 343,
+        "outcome": "expected"
+      },
+      {
+        "title": "Whitespace-only title is rejected",
+        "project": "firefox",
+        "duration": 753,
+        "outcome": "expected"
+      },
+      {
+        "title": "Whitespace-only title is rejected",
+        "project": "webkit",
+        "duration": 1086,
+        "outcome": "expected"
+      },
+      {
+        "title": "Reopening the create dialog clears the previous error and input",
+        "project": "chromium",
+        "duration": 438,
+        "outcome": "expected"
+      },
+      {
+        "title": "Reopening the create dialog clears the previous error and input",
+        "project": "firefox",
+        "duration": 1756,
+        "outcome": "expected"
+      },
+      {
+        "title": "Reopening the create dialog clears the previous error and input",
+        "project": "webkit",
+        "duration": 1444,
+        "outcome": "expected"
+      },
+      {
+        "title": "Cancelling a delete keeps the issue",
+        "project": "chromium",
+        "duration": 338,
+        "outcome": "expected"
+      },
+      {
+        "title": "Cancelling a delete keeps the issue",
+        "project": "firefox",
+        "duration": 1124,
+        "outcome": "expected"
+      },
+      {
+        "title": "Cancelling a delete keeps the issue",
+        "project": "webkit",
+        "duration": 1039,
+        "outcome": "expected"
+      },
+      {
+        "title": "Delete button does not open the issue details",
+        "project": "chromium",
+        "duration": 314,
+        "outcome": "expected"
+      },
+      {
+        "title": "Delete button does not open the issue details",
+        "project": "firefox",
+        "duration": 788,
+        "outcome": "expected"
+      },
+      {
+        "title": "Delete button does not open the issue details",
+        "project": "webkit",
+        "duration": 908,
+        "outcome": "expected"
+      },
+      {
+        "title": "Corrupted saved data falls back to the default board",
+        "project": "chromium",
+        "duration": 320,
+        "outcome": "expected"
+      },
+      {
+        "title": "Corrupted saved data falls back to the default board",
+        "project": "firefox",
+        "duration": 1013,
+        "outcome": "expected"
+      },
+      {
+        "title": "Corrupted saved data falls back to the default board",
+        "project": "webkit",
+        "duration": 840,
+        "outcome": "expected"
+      },
+      {
+        "title": "navigation buttons display",
+        "project": "chromium",
+        "duration": 455,
+        "outcome": "expected"
+      },
+      {
+        "title": "navigation buttons display",
+        "project": "firefox",
+        "duration": 1061,
+        "outcome": "expected"
+      },
+      {
+        "title": "navigation buttons display",
+        "project": "webkit",
+        "duration": 843,
+        "outcome": "expected"
+      },
+      {
+        "title": "Home button",
+        "project": "chromium",
+        "duration": 285,
+        "outcome": "expected"
+      },
+      {
+        "title": "Home button",
+        "project": "firefox",
+        "duration": 827,
+        "outcome": "expected"
+      },
+      {
+        "title": "Home button",
+        "project": "webkit",
+        "duration": 915,
+        "outcome": "expected"
+      },
+      {
+        "title": "About button",
+        "project": "chromium",
+        "duration": 448,
+        "outcome": "expected"
+      },
+      {
+        "title": "About button",
+        "project": "firefox",
+        "duration": 1281,
+        "outcome": "expected"
+      },
+      {
+        "title": "About button",
+        "project": "webkit",
+        "duration": 1370,
+        "outcome": "expected"
+      },
+      {
+        "title": "Blog button",
+        "project": "chromium",
+        "duration": 426,
+        "outcome": "expected"
+      },
+      {
+        "title": "Blog button",
+        "project": "firefox",
+        "duration": 910,
+        "outcome": "expected"
+      },
+      {
+        "title": "Blog button",
+        "project": "webkit",
+        "duration": 1051,
+        "outcome": "expected"
+      },
+      {
+        "title": "Portfolio button",
+        "project": "chromium",
+        "duration": 507,
+        "outcome": "expected"
+      },
+      {
+        "title": "Portfolio button",
+        "project": "firefox",
+        "duration": 928,
+        "outcome": "expected"
+      },
+      {
+        "title": "Portfolio button",
+        "project": "webkit",
+        "duration": 1110,
+        "outcome": "expected"
+      },
+      {
+        "title": "Contact button",
+        "project": "chromium",
+        "duration": 530,
+        "outcome": "expected"
+      },
+      {
+        "title": "Contact button",
+        "project": "firefox",
+        "duration": 958,
+        "outcome": "expected"
+      },
+      {
+        "title": "Contact button",
+        "project": "webkit",
+        "duration": 1225,
+        "outcome": "expected"
+      },
+      {
+        "title": "Go Back button from About returns to home",
+        "project": "chromium",
+        "duration": 471,
+        "outcome": "expected"
+      },
+      {
+        "title": "Go Back button from About returns to home",
+        "project": "firefox",
+        "duration": 2118,
+        "outcome": "expected"
+      },
+      {
+        "title": "Go Back button from About returns to home",
+        "project": "webkit",
+        "duration": 1204,
+        "outcome": "expected"
+      },
+      {
+        "title": "Go Back button from Blog returns to home",
+        "project": "chromium",
+        "duration": 496,
+        "outcome": "expected"
+      },
+      {
+        "title": "Go Back button from Blog returns to home",
+        "project": "firefox",
+        "duration": 1300,
+        "outcome": "expected"
+      },
+      {
+        "title": "Go Back button from Blog returns to home",
+        "project": "webkit",
+        "duration": 1390,
+        "outcome": "expected"
+      },
+      {
+        "title": "Go Back button from Portfolio returns to home",
+        "project": "chromium",
+        "duration": 477,
+        "outcome": "expected"
+      },
+      {
+        "title": "Go Back button from Portfolio returns to home",
+        "project": "firefox",
+        "duration": 1553,
+        "outcome": "expected"
+      },
+      {
+        "title": "Go Back button from Portfolio returns to home",
+        "project": "webkit",
+        "duration": 1232,
+        "outcome": "expected"
+      },
+      {
+        "title": "Go Back button from Contact returns to home",
+        "project": "chromium",
+        "duration": 892,
+        "outcome": "expected"
+      },
+      {
+        "title": "Go Back button from Contact returns to home",
+        "project": "firefox",
+        "duration": 1163,
+        "outcome": "expected"
+      },
+      {
+        "title": "Go Back button from Contact returns to home",
+        "project": "webkit",
+        "duration": 1220,
+        "outcome": "expected"
+      },
+      {
+        "title": "Poster is shown and movie details are transparent on load",
+        "project": "chromium",
+        "duration": 474,
+        "outcome": "expected"
+      },
+      {
+        "title": "Poster is shown and movie details are transparent on load",
+        "project": "firefox",
+        "duration": 1099,
+        "outcome": "expected"
+      },
+      {
+        "title": "Poster is shown and movie details are transparent on load",
+        "project": "webkit",
+        "duration": 838,
+        "outcome": "expected"
+      },
+      {
+        "title": "Hovering the poster reveals the movie price",
+        "project": "chromium",
+        "duration": 1078,
+        "outcome": "expected"
+      },
+      {
+        "title": "Hovering the poster reveals the movie price",
+        "project": "firefox",
+        "duration": 1845,
+        "outcome": "expected"
+      },
+      {
+        "title": "Hovering the poster reveals the movie price",
+        "project": "webkit",
+        "duration": 1752,
+        "outcome": "expected"
+      },
+      {
+        "title": "Hover shows the full movie card content",
+        "project": "chromium",
+        "duration": 1111,
+        "outcome": "expected"
+      },
+      {
+        "title": "Hover shows the full movie card content",
+        "project": "firefox",
+        "duration": 1635,
+        "outcome": "expected"
+      },
+      {
+        "title": "Hover shows the full movie card content",
+        "project": "webkit",
+        "duration": 1799,
+        "outcome": "expected"
+      },
+      {
+        "title": "Moving the pointer away hides the details again",
+        "project": "chromium",
+        "duration": 1141,
+        "outcome": "expected"
+      },
+      {
+        "title": "Moving the pointer away hides the details again",
+        "project": "firefox",
+        "duration": 1372,
+        "outcome": "expected"
+      },
+      {
+        "title": "Moving the pointer away hides the details again",
+        "project": "webkit",
+        "duration": 1390,
+        "outcome": "expected"
+      },
+      {
+        "title": "Repeated hover in and out toggles the details each time",
+        "project": "chromium",
+        "duration": 2961,
+        "outcome": "expected"
+      },
+      {
+        "title": "Repeated hover in and out toggles the details each time",
+        "project": "firefox",
+        "duration": 2985,
+        "outcome": "expected"
+      },
+      {
+        "title": "Repeated hover in and out toggles the details each time",
+        "project": "webkit",
+        "duration": 3161,
+        "outcome": "expected"
+      },
+      {
+        "title": "Hovering the area below the poster also reveals the details",
+        "project": "chromium",
+        "duration": 1226,
+        "outcome": "expected"
+      },
+      {
+        "title": "Hovering the area below the poster also reveals the details",
+        "project": "firefox",
+        "duration": 1859,
+        "outcome": "expected"
+      },
+      {
+        "title": "Hovering the area below the poster also reveals the details",
+        "project": "webkit",
+        "duration": 1874,
+        "outcome": "expected"
+      },
+      {
+        "title": "Hover reveals the price at a mobile viewport",
+        "project": "chromium",
+        "duration": 1384,
+        "outcome": "expected"
+      },
+      {
+        "title": "Hover reveals the price at a mobile viewport",
+        "project": "firefox",
+        "duration": 1943,
+        "outcome": "expected"
+      },
+      {
+        "title": "Hover reveals the price at a mobile viewport",
+        "project": "webkit",
+        "duration": 1627,
+        "outcome": "expected"
+      },
+      {
+        "title": "Keyboard focus on the poster link does not reveal the details",
+        "project": "chromium",
+        "duration": 368,
+        "outcome": "expected"
+      },
+      {
+        "title": "Keyboard focus on the poster link does not reveal the details",
+        "project": "firefox",
+        "duration": 688,
+        "outcome": "expected"
+      },
+      {
+        "title": "Keyboard focus on the poster link does not reveal the details",
+        "project": "webkit",
+        "duration": 831,
+        "outcome": "expected"
+      },
+      {
+        "title": "Buy now can receive keyboard focus while invisible",
+        "project": "chromium",
+        "duration": 373,
+        "outcome": "expected"
+      },
+      {
+        "title": "Buy now can receive keyboard focus while invisible",
+        "project": "firefox",
+        "duration": 750,
+        "outcome": "expected"
+      },
+      {
+        "title": "Buy now can receive keyboard focus while invisible",
+        "project": "webkit",
+        "duration": 736,
+        "outcome": "expected"
+      },
+      {
+        "title": "Buy now has no purchase action",
+        "project": "chromium",
+        "duration": 1228,
+        "outcome": "expected"
+      },
+      {
+        "title": "Buy now has no purchase action",
+        "project": "firefox",
+        "duration": 1451,
+        "outcome": "expected"
+      },
+      {
+        "title": "Buy now has no purchase action",
+        "project": "webkit",
+        "duration": 1929,
+        "outcome": "expected"
+      },
+      {
+        "title": "Page shows the Open New Tab button",
+        "project": "chromium",
+        "duration": 339,
+        "outcome": "expected"
+      },
+      {
+        "title": "Page shows the Open New Tab button",
+        "project": "firefox",
+        "duration": 635,
+        "outcome": "expected"
+      },
+      {
+        "title": "Page shows the Open New Tab button",
+        "project": "webkit",
+        "duration": 713,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking the button opens the new page in a new tab",
+        "project": "chromium",
+        "duration": 552,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking the button opens the new page in a new tab",
+        "project": "firefox",
+        "duration": 1676,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking the button opens the new page in a new tab",
+        "project": "webkit",
+        "duration": 1838,
+        "outcome": "expected"
+      },
+      {
+        "title": "Original tab stays on the same page",
+        "project": "chromium",
+        "duration": 602,
+        "outcome": "expected"
+      },
+      {
+        "title": "Original tab stays on the same page",
+        "project": "firefox",
+        "duration": 1125,
+        "outcome": "expected"
+      },
+      {
+        "title": "Original tab stays on the same page",
+        "project": "webkit",
+        "duration": 1258,
+        "outcome": "expected"
+      },
+      {
+        "title": "Closing the new tab returns control to the original",
+        "project": "chromium",
+        "duration": 644,
+        "outcome": "expected"
+      },
+      {
+        "title": "Closing the new tab returns control to the original",
+        "project": "firefox",
+        "duration": 1503,
+        "outcome": "expected"
+      },
+      {
+        "title": "Closing the new tab returns control to the original",
+        "project": "webkit",
+        "duration": 1557,
+        "outcome": "expected"
+      },
+      {
+        "title": "Open the new tab using the keyboard only",
+        "project": "chromium",
+        "duration": 406,
+        "outcome": "expected"
+      },
+      {
+        "title": "Open the new tab using the keyboard only",
+        "project": "firefox",
+        "duration": 787,
+        "outcome": "expected"
+      },
+      {
+        "title": "Open the new tab using the keyboard only",
+        "project": "webkit",
+        "duration": 1062,
+        "outcome": "expected"
+      },
+      {
+        "title": "Each click opens a separate tab",
+        "project": "chromium",
+        "duration": 785,
+        "outcome": "expected"
+      },
+      {
+        "title": "Each click opens a separate tab",
+        "project": "firefox",
+        "duration": 1035,
+        "outcome": "expected"
+      },
+      {
+        "title": "Each click opens a separate tab",
+        "project": "webkit",
+        "duration": 1733,
+        "outcome": "expected"
+      },
+      {
+        "title": "New tab works on a mobile-sized viewport",
+        "project": "chromium",
+        "duration": 386,
+        "outcome": "expected"
+      },
+      {
+        "title": "New tab works on a mobile-sized viewport",
+        "project": "firefox",
+        "duration": 1812,
+        "outcome": "expected"
+      },
+      {
+        "title": "New tab works on a mobile-sized viewport",
+        "project": "webkit",
+        "duration": 1169,
+        "outcome": "expected"
+      },
+      {
+        "title": "Old .html URL redirects to the clean new page URL",
+        "project": "chromium",
+        "duration": 489,
+        "outcome": "expected"
+      },
+      {
+        "title": "Old .html URL redirects to the clean new page URL",
+        "project": "firefox",
+        "duration": 1107,
+        "outcome": "expected"
+      },
+      {
+        "title": "Old .html URL redirects to the clean new page URL",
+        "project": "webkit",
+        "duration": 1281,
+        "outcome": "expected"
+      },
+      {
+        "title": "New tab has no access to the opener window",
+        "project": "chromium",
+        "duration": 495,
+        "outcome": "expected"
+      },
+      {
+        "title": "New tab has no access to the opener window",
+        "project": "firefox",
+        "duration": 1021,
+        "outcome": "expected"
+      },
+      {
+        "title": "New tab has no access to the opener window",
+        "project": "webkit",
+        "duration": 1256,
+        "outcome": "expected"
+      },
+      {
+        "title": "New page has no link back to the original page",
+        "project": "chromium",
+        "duration": 413,
+        "outcome": "expected"
+      },
+      {
+        "title": "New page has no link back to the original page",
+        "project": "firefox",
+        "duration": 903,
+        "outcome": "expected"
+      },
+      {
+        "title": "New page has no link back to the original page",
+        "project": "webkit",
+        "duration": 1251,
+        "outcome": "expected"
+      },
+      {
+        "title": "Random initial state is internally consistent",
+        "project": "chromium",
+        "duration": 522,
+        "outcome": "expected"
+      },
+      {
+        "title": "Random initial state is internally consistent",
+        "project": "firefox",
+        "duration": 802,
+        "outcome": "expected"
+      },
+      {
+        "title": "Random initial state is internally consistent",
+        "project": "webkit",
+        "duration": 824,
+        "outcome": "expected"
+      },
+      {
+        "title": "Welcome modal is displayed",
+        "project": "chromium",
+        "duration": 428,
+        "outcome": "expected"
+      },
+      {
+        "title": "Welcome modal is displayed",
+        "project": "firefox",
+        "duration": 936,
+        "outcome": "expected"
+      },
+      {
+        "title": "Welcome modal is displayed",
+        "project": "webkit",
+        "duration": 849,
+        "outcome": "expected"
+      },
+      {
+        "title": "Toggle button closes the modal",
+        "project": "chromium",
+        "duration": 1128,
+        "outcome": "expected"
+      },
+      {
+        "title": "Toggle button closes the modal",
+        "project": "firefox",
+        "duration": 1215,
+        "outcome": "expected"
+      },
+      {
+        "title": "Toggle button closes the modal",
+        "project": "webkit",
+        "duration": 1015,
+        "outcome": "expected"
+      },
+      {
+        "title": "Modal can be reopened after closing",
+        "project": "chromium",
+        "duration": 523,
+        "outcome": "expected"
+      },
+      {
+        "title": "Modal can be reopened after closing",
+        "project": "firefox",
+        "duration": 1099,
+        "outcome": "expected"
+      },
+      {
+        "title": "Modal can be reopened after closing",
+        "project": "webkit",
+        "duration": 1102,
+        "outcome": "expected"
+      },
+      {
+        "title": "Rapid toggling ends in the state given by click parity",
+        "project": "chromium",
+        "duration": 1455,
+        "outcome": "expected"
+      },
+      {
+        "title": "Rapid toggling ends in the state given by click parity",
+        "project": "firefox",
+        "duration": 1425,
+        "outcome": "expected"
+      },
+      {
+        "title": "Rapid toggling ends in the state given by click parity",
+        "project": "webkit",
+        "duration": 1201,
+        "outcome": "expected"
+      },
+      {
+        "title": "Modal can be closed on a mobile viewport",
+        "project": "chromium",
+        "duration": 407,
+        "outcome": "expected"
+      },
+      {
+        "title": "Modal can be closed on a mobile viewport",
+        "project": "firefox",
+        "duration": 1076,
+        "outcome": "expected"
+      },
+      {
+        "title": "Modal can be closed on a mobile viewport",
+        "project": "webkit",
+        "duration": 800,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking the welcome link keeps the modal open",
+        "project": "chromium",
+        "duration": 504,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking the welcome link keeps the modal open",
+        "project": "firefox",
+        "duration": 1771,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking the welcome link keeps the modal open",
+        "project": "webkit",
+        "duration": 1023,
+        "outcome": "expected"
+      },
+      {
+        "title": "Closed state is not persisted across reloads",
+        "project": "chromium",
+        "duration": 535,
+        "outcome": "expected"
+      },
+      {
+        "title": "Closed state is not persisted across reloads",
+        "project": "firefox",
+        "duration": 1283,
+        "outcome": "expected"
+      },
+      {
+        "title": "Closed state is not persisted across reloads",
+        "project": "webkit",
+        "duration": 1020,
+        "outcome": "expected"
+      },
+      {
+        "title": "Escape key does not dismiss the modal",
+        "project": "chromium",
+        "duration": 493,
+        "outcome": "expected"
+      },
+      {
+        "title": "Escape key does not dismiss the modal",
+        "project": "firefox",
+        "duration": 1177,
+        "outcome": "expected"
+      },
+      {
+        "title": "Escape key does not dismiss the modal",
+        "project": "webkit",
+        "duration": 955,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking the overlay background does not dismiss the modal",
+        "project": "chromium",
+        "duration": 439,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking the overlay background does not dismiss the modal",
+        "project": "firefox",
+        "duration": 989,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking the overlay background does not dismiss the modal",
+        "project": "webkit",
+        "duration": 1076,
+        "outcome": "expected"
+      },
+      {
+        "title": "Toggle cannot receive keyboard focus",
+        "project": "chromium",
+        "duration": 412,
+        "outcome": "expected"
+      },
+      {
+        "title": "Toggle cannot receive keyboard focus",
+        "project": "firefox",
+        "duration": 1111,
+        "outcome": "expected"
+      },
+      {
+        "title": "Toggle cannot receive keyboard focus",
+        "project": "webkit",
+        "duration": 916,
+        "outcome": "expected"
+      },
+      {
+        "title": "Closing the modal does not restore the default title",
+        "project": "chromium",
+        "duration": 510,
+        "outcome": "expected"
+      },
+      {
+        "title": "Closing the modal does not restore the default title",
+        "project": "firefox",
+        "duration": 866,
+        "outcome": "expected"
+      },
+      {
+        "title": "Closing the modal does not restore the default title",
+        "project": "webkit",
+        "duration": 893,
+        "outcome": "expected"
+      },
+      {
+        "title": "Default launch screen is displayed",
+        "project": "chromium",
+        "duration": 321,
+        "outcome": "expected"
+      },
+      {
+        "title": "Default launch screen is displayed",
+        "project": "firefox",
+        "duration": 861,
+        "outcome": "expected"
+      },
+      {
+        "title": "Default launch screen is displayed",
+        "project": "webkit",
+        "duration": 807,
+        "outcome": "expected"
+      },
+      {
+        "title": "Modal can be opened manually",
+        "project": "chromium",
+        "duration": 1264,
+        "outcome": "expected"
+      },
+      {
+        "title": "Modal can be opened manually",
+        "project": "firefox",
+        "duration": 1176,
+        "outcome": "expected"
+      },
+      {
+        "title": "Modal can be opened manually",
+        "project": "webkit",
+        "duration": 936,
+        "outcome": "expected"
+      },
+      {
+        "title": "Initial state shows the prompt and Open button",
+        "project": "chromium",
+        "duration": 336,
+        "outcome": "expected"
+      },
+      {
+        "title": "Initial state shows the prompt and Open button",
+        "project": "firefox",
+        "duration": 556,
+        "outcome": "expected"
+      },
+      {
+        "title": "Initial state shows the prompt and Open button",
+        "project": "webkit",
+        "duration": 652,
+        "outcome": "expected"
+      },
+      {
+        "title": "Open launches the pop-up window",
+        "project": "chromium",
+        "duration": 500,
+        "outcome": "expected"
+      },
+      {
+        "title": "Open launches the pop-up window",
+        "project": "firefox",
+        "duration": 1253,
+        "outcome": "expected"
+      },
+      {
+        "title": "Open launches the pop-up window",
+        "project": "webkit",
+        "duration": 1239,
+        "outcome": "expected"
+      },
+      {
+        "title": "Submit closes the pop-up and updates the opener",
+        "project": "chromium",
+        "duration": 391,
+        "outcome": "expected"
+      },
+      {
+        "title": "Submit closes the pop-up and updates the opener",
+        "project": "firefox",
+        "duration": 1802,
+        "outcome": "expected"
+      },
+      {
+        "title": "Submit closes the pop-up and updates the opener",
+        "project": "webkit",
+        "duration": 1240,
+        "outcome": "expected"
+      },
+      {
+        "title": "Full flow works with the keyboard only",
+        "project": "chromium",
+        "duration": 338,
+        "outcome": "expected"
+      },
+      {
+        "title": "Full flow works with the keyboard only",
+        "project": "firefox",
+        "duration": 903,
+        "outcome": "expected"
+      },
+      {
+        "title": "Full flow works with the keyboard only",
+        "project": "webkit",
+        "duration": 955,
+        "outcome": "expected"
+      },
+      {
+        "title": "Open and submit can be repeated",
+        "project": "chromium",
+        "duration": 677,
+        "outcome": "expected"
+      },
+      {
+        "title": "Open and submit can be repeated",
+        "project": "firefox",
+        "duration": 1565,
+        "outcome": "expected"
+      },
+      {
+        "title": "Open and submit can be repeated",
+        "project": "webkit",
+        "duration": 1396,
+        "outcome": "expected"
+      },
+      {
+        "title": "Any click inside the pop-up updates the opener",
+        "project": "chromium",
+        "duration": 356,
+        "outcome": "expected"
+      },
+      {
+        "title": "Any click inside the pop-up updates the opener",
+        "project": "firefox",
+        "duration": 1420,
+        "outcome": "expected"
+      },
+      {
+        "title": "Any click inside the pop-up updates the opener",
+        "project": "webkit",
+        "duration": 1138,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking Open again reuses the existing pop-up window",
+        "project": "chromium",
+        "duration": 441,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking Open again reuses the existing pop-up window",
+        "project": "firefox",
+        "duration": 1159,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking Open again reuses the existing pop-up window",
+        "project": "webkit",
+        "duration": 1283,
+        "outcome": "expected"
+      },
+      {
+        "title": "Closing the pop-up without submitting changes nothing",
+        "project": "chromium",
+        "duration": 448,
+        "outcome": "expected"
+      },
+      {
+        "title": "Closing the pop-up without submitting changes nothing",
+        "project": "firefox",
+        "duration": 1084,
+        "outcome": "expected"
+      },
+      {
+        "title": "Closing the pop-up without submitting changes nothing",
+        "project": "webkit",
+        "duration": 1190,
+        "outcome": "expected"
+      },
+      {
+        "title": "Submit after re-opening an already open pop-up is not reported",
+        "project": "chromium",
+        "duration": 530,
+        "outcome": "expected"
+      },
+      {
+        "title": "Submit after re-opening an already open pop-up is not reported",
+        "project": "firefox",
+        "duration": 1911,
+        "outcome": "expected"
+      },
+      {
+        "title": "Submit after re-opening an already open pop-up is not reported",
+        "project": "webkit",
+        "duration": 1387,
+        "outcome": "expected"
+      },
+      {
+        "title": "Generate QR Code",
+        "project": "chromium",
+        "duration": 1469,
+        "outcome": "expected"
+      },
+      {
+        "title": "Generate QR Code",
+        "project": "firefox",
+        "duration": 1267,
+        "outcome": "expected"
+      },
+      {
+        "title": "Generate QR Code",
+        "project": "webkit",
+        "duration": 2099,
+        "outcome": "expected"
+      },
+      {
+        "title": "Generate QR Code with empty input",
+        "project": "chromium",
+        "duration": 287,
+        "outcome": "expected"
+      },
+      {
+        "title": "Generate QR Code with empty input",
+        "project": "firefox",
+        "duration": 843,
+        "outcome": "expected"
+      },
+      {
+        "title": "Generate QR Code with empty input",
+        "project": "webkit",
+        "duration": 905,
+        "outcome": "expected"
+      },
+      {
+        "title": "Default slider state on page load",
+        "project": "chromium",
+        "duration": 504,
+        "outcome": "expected"
+      },
+      {
+        "title": "Default slider state on page load",
+        "project": "firefox",
+        "duration": 1144,
+        "outcome": "expected"
+      },
+      {
+        "title": "Default slider state on page load",
+        "project": "webkit",
+        "duration": 1041,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar minimum value",
+        "project": "chromium",
+        "duration": 277,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar minimum value",
+        "project": "firefox",
+        "duration": 1268,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar minimum value",
+        "project": "webkit",
+        "duration": 834,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar max value",
+        "project": "chromium",
+        "duration": 310,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar max value",
+        "project": "firefox",
+        "duration": 699,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar max value",
+        "project": "webkit",
+        "duration": 941,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar min value",
+        "project": "chromium",
+        "duration": 1056,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar min value",
+        "project": "firefox",
+        "duration": 1416,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar min value",
+        "project": "webkit",
+        "duration": 1091,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar max value",
+        "project": "chromium",
+        "duration": 1146,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar max value",
+        "project": "firefox",
+        "duration": 1381,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar max value",
+        "project": "webkit",
+        "duration": 1321,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar min value",
+        "project": "chromium",
+        "duration": 1049,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar min value",
+        "project": "firefox",
+        "duration": 1757,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar min value",
+        "project": "webkit",
+        "duration": 1165,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar max value",
+        "project": "chromium",
+        "duration": 1043,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar max value",
+        "project": "firefox",
+        "duration": 1351,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar max value",
+        "project": "webkit",
+        "duration": 1529,
+        "outcome": "expected"
+      },
+      {
+        "title": "Send Feedback click hides button and shows confirmation",
+        "project": "chromium",
+        "duration": 370,
+        "outcome": "expected"
+      },
+      {
+        "title": "Send Feedback click hides button and shows confirmation",
+        "project": "firefox",
+        "duration": 639,
+        "outcome": "expected"
+      },
+      {
+        "title": "Send Feedback click hides button and shows confirmation",
+        "project": "webkit",
+        "duration": 1007,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar min value",
+        "project": "chromium",
+        "duration": 1057,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar min value",
+        "project": "firefox",
+        "duration": 1811,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar min value",
+        "project": "webkit",
+        "duration": 1600,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar max value",
+        "project": "chromium",
+        "duration": 1095,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar max value",
+        "project": "firefox",
+        "duration": 1505,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar max value",
+        "project": "webkit",
+        "duration": 1611,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar min value",
+        "project": "chromium",
+        "duration": 1048,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar min value",
+        "project": "firefox",
+        "duration": 1538,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar min value",
+        "project": "webkit",
+        "duration": 1156,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar max value",
+        "project": "chromium",
+        "duration": 1061,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar max value",
+        "project": "firefox",
+        "duration": 2414,
+        "outcome": "expected"
+      },
+      {
+        "title": "Range bar max value",
+        "project": "webkit",
+        "duration": 1562,
+        "outcome": "expected"
+      },
+      {
+        "title": "Default state has no rating selected",
+        "project": "chromium",
+        "duration": 587,
+        "outcome": "expected"
+      },
+      {
+        "title": "Default state has no rating selected",
+        "project": "firefox",
+        "duration": 683,
+        "outcome": "expected"
+      },
+      {
+        "title": "Default state has no rating selected",
+        "project": "webkit",
+        "duration": 1087,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting 1 star(s) shows \"I just hate it\"",
+        "project": "chromium",
+        "duration": 322,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting 1 star(s) shows \"I just hate it\"",
+        "project": "firefox",
+        "duration": 787,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting 1 star(s) shows \"I just hate it\"",
+        "project": "webkit",
+        "duration": 973,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting 2 star(s) shows \"I don't like it\"",
+        "project": "chromium",
+        "duration": 1091,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting 2 star(s) shows \"I don't like it\"",
+        "project": "firefox",
+        "duration": 942,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting 2 star(s) shows \"I don't like it\"",
+        "project": "webkit",
+        "duration": 1423,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting 3 star(s) shows \"This is awesome\"",
+        "project": "chromium",
+        "duration": 1096,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting 3 star(s) shows \"This is awesome\"",
+        "project": "firefox",
+        "duration": 1010,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting 3 star(s) shows \"This is awesome\"",
+        "project": "webkit",
+        "duration": 1358,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting 4 star(s) shows \"I just like it\"",
+        "project": "chromium",
+        "duration": 1147,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting 4 star(s) shows \"I just like it\"",
+        "project": "firefox",
+        "duration": 1188,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting 4 star(s) shows \"I just like it\"",
+        "project": "webkit",
+        "duration": 1255,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting 5 star(s) shows \"I just love it\"",
+        "project": "chromium",
+        "duration": 1089,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting 5 star(s) shows \"I just love it\"",
+        "project": "firefox",
+        "duration": 1336,
+        "outcome": "expected"
+      },
+      {
+        "title": "Selecting 5 star(s) shows \"I just love it\"",
+        "project": "webkit",
+        "duration": 1443,
+        "outcome": "expected"
+      },
+      {
+        "title": "Changing from 5 stars to 1 star updates everything",
+        "project": "chromium",
+        "duration": 1908,
+        "outcome": "expected"
+      },
+      {
+        "title": "Changing from 5 stars to 1 star updates everything",
+        "project": "firefox",
+        "duration": 1872,
+        "outcome": "expected"
+      },
+      {
+        "title": "Changing from 5 stars to 1 star updates everything",
+        "project": "webkit",
+        "duration": 1949,
+        "outcome": "expected"
+      },
+      {
+        "title": "Hovering a star previews the highlight without changing the rating",
+        "project": "chromium",
+        "duration": 1193,
+        "outcome": "expected"
+      },
+      {
+        "title": "Hovering a star previews the highlight without changing the rating",
+        "project": "firefox",
+        "duration": 1094,
+        "outcome": "expected"
+      },
+      {
+        "title": "Hovering a star previews the highlight without changing the rating",
+        "project": "webkit",
+        "duration": 1409,
+        "outcome": "expected"
+      },
+      {
+        "title": "Rapid clicks across all stars settle on the last one",
+        "project": "chromium",
+        "duration": 1243,
+        "outcome": "expected"
+      },
+      {
+        "title": "Rapid clicks across all stars settle on the last one",
+        "project": "firefox",
+        "duration": 1413,
+        "outcome": "expected"
+      },
+      {
+        "title": "Rapid clicks across all stars settle on the last one",
+        "project": "webkit",
+        "duration": 1904,
+        "outcome": "expected"
+      },
+      {
+        "title": "Rating works on a mobile viewport",
+        "project": "chromium",
+        "duration": 1353,
+        "outcome": "expected"
+      },
+      {
+        "title": "Rating works on a mobile viewport",
+        "project": "firefox",
+        "duration": 1502,
+        "outcome": "expected"
+      },
+      {
+        "title": "Rating works on a mobile viewport",
+        "project": "webkit",
+        "duration": 1153,
+        "outcome": "expected"
+      },
+      {
+        "title": "Re-clicking the selected star does not clear the rating",
+        "project": "chromium",
+        "duration": 710,
+        "outcome": "expected"
+      },
+      {
+        "title": "Re-clicking the selected star does not clear the rating",
+        "project": "firefox",
+        "duration": 1272,
+        "outcome": "expected"
+      },
+      {
+        "title": "Re-clicking the selected star does not clear the rating",
+        "project": "webkit",
+        "duration": 1237,
+        "outcome": "expected"
+      },
+      {
+        "title": "Hover alone does not select a rating",
+        "project": "chromium",
+        "duration": 379,
+        "outcome": "expected"
+      },
+      {
+        "title": "Hover alone does not select a rating",
+        "project": "firefox",
+        "duration": 749,
+        "outcome": "expected"
+      },
+      {
+        "title": "Hover alone does not select a rating",
+        "project": "webkit",
+        "duration": 979,
+        "outcome": "expected"
+      },
+      {
+        "title": "Star inputs are hidden from keyboard and assistive tech",
+        "project": "chromium",
+        "duration": 279,
+        "outcome": "expected"
+      },
+      {
+        "title": "Star inputs are hidden from keyboard and assistive tech",
+        "project": "firefox",
+        "duration": 710,
+        "outcome": "expected"
+      },
+      {
+        "title": "Star inputs are hidden from keyboard and assistive tech",
+        "project": "webkit",
+        "duration": 815,
+        "outcome": "expected"
+      },
+      {
+        "title": "Redirection",
+        "project": "chromium",
+        "duration": 5878,
+        "outcome": "expected"
+      },
+      {
+        "title": "Redirection",
+        "project": "firefox",
+        "duration": 9780,
+        "outcome": "expected"
+      },
+      {
+        "title": "Redirection",
+        "project": "webkit",
+        "duration": 7181,
+        "outcome": "expected"
+      },
+      {
+        "title": "Go Back button",
+        "project": "chromium",
+        "duration": 4077,
+        "outcome": "expected"
+      },
+      {
+        "title": "Go Back button",
+        "project": "firefox",
+        "duration": 7342,
+        "outcome": "expected"
+      },
+      {
+        "title": "Go Back button",
+        "project": "webkit",
+        "duration": 9222,
+        "outcome": "expected"
+      },
+      {
+        "title": "Register view is shown by default",
+        "project": "chromium",
+        "duration": 449,
+        "outcome": "expected"
+      },
+      {
+        "title": "Register view is shown by default",
+        "project": "firefox",
+        "duration": 821,
+        "outcome": "expected"
+      },
+      {
+        "title": "Register view is shown by default",
+        "project": "webkit",
+        "duration": 829,
+        "outcome": "expected"
+      },
+      {
+        "title": "Successful registration redirects to login with success message",
+        "project": "chromium",
+        "duration": 407,
+        "outcome": "expected"
+      },
+      {
+        "title": "Successful registration redirects to login with success message",
+        "project": "firefox",
+        "duration": 921,
+        "outcome": "expected"
+      },
+      {
+        "title": "Successful registration redirects to login with success message",
+        "project": "webkit",
+        "duration": 1012,
+        "outcome": "expected"
+      },
+      {
+        "title": "Registered user can log in and sees the dashboard",
+        "project": "chromium",
+        "duration": 458,
+        "outcome": "expected"
+      },
+      {
+        "title": "Registered user can log in and sees the dashboard",
+        "project": "firefox",
+        "duration": 899,
+        "outcome": "expected"
+      },
+      {
+        "title": "Registered user can log in and sees the dashboard",
+        "project": "webkit",
+        "duration": 1545,
+        "outcome": "expected"
+      },
+      {
+        "title": "Log Out returns to an empty login view",
+        "project": "chromium",
+        "duration": 430,
+        "outcome": "expected"
+      },
+      {
+        "title": "Log Out returns to an empty login view",
+        "project": "firefox",
+        "duration": 1281,
+        "outcome": "expected"
+      },
+      {
+        "title": "Log Out returns to an empty login view",
+        "project": "webkit",
+        "duration": 1242,
+        "outcome": "expected"
+      },
+      {
+        "title": "Log In and Sign Up links switch between views",
+        "project": "chromium",
+        "duration": 357,
+        "outcome": "expected"
+      },
+      {
+        "title": "Log In and Sign Up links switch between views",
+        "project": "firefox",
+        "duration": 1467,
+        "outcome": "expected"
+      },
+      {
+        "title": "Log In and Sign Up links switch between views",
+        "project": "webkit",
+        "duration": 1048,
+        "outcome": "expected"
+      },
+      {
+        "title": "Show/Hide toggles password visibility",
+        "project": "chromium",
+        "duration": 387,
+        "outcome": "expected"
+      },
+      {
+        "title": "Show/Hide toggles password visibility",
+        "project": "firefox",
+        "duration": 881,
+        "outcome": "expected"
+      },
+      {
+        "title": "Show/Hide toggles password visibility",
+        "project": "webkit",
+        "duration": 1097,
+        "outcome": "expected"
+      },
+      {
+        "title": "Password of exactly 8 characters is accepted",
+        "project": "chromium",
+        "duration": 335,
+        "outcome": "expected"
+      },
+      {
+        "title": "Password of exactly 8 characters is accepted",
+        "project": "firefox",
+        "duration": 1136,
+        "outcome": "expected"
+      },
+      {
+        "title": "Password of exactly 8 characters is accepted",
+        "project": "webkit",
+        "duration": 957,
+        "outcome": "expected"
+      },
+      {
+        "title": "Name and email are trimmed on register and login",
+        "project": "chromium",
+        "duration": 475,
+        "outcome": "expected"
+      },
+      {
+        "title": "Name and email are trimmed on register and login",
+        "project": "firefox",
+        "duration": 943,
+        "outcome": "expected"
+      },
+      {
+        "title": "Name and email are trimmed on register and login",
+        "project": "webkit",
+        "duration": 1062,
+        "outcome": "expected"
+      },
+      {
+        "title": "Register form is reset after a successful registration",
+        "project": "chromium",
+        "duration": 412,
+        "outcome": "expected"
+      },
+      {
+        "title": "Register form is reset after a successful registration",
+        "project": "firefox",
+        "duration": 854,
+        "outcome": "expected"
+      },
+      {
+        "title": "Register form is reset after a successful registration",
+        "project": "webkit",
+        "duration": 1076,
+        "outcome": "expected"
+      },
+      {
+        "title": "Switching views clears validation errors",
+        "project": "chromium",
+        "duration": 355,
+        "outcome": "expected"
+      },
+      {
+        "title": "Switching views clears validation errors",
+        "project": "firefox",
+        "duration": 906,
+        "outcome": "expected"
+      },
+      {
+        "title": "Switching views clears validation errors",
+        "project": "webkit",
+        "duration": 1145,
+        "outcome": "expected"
+      },
+      {
+        "title": "Pressing Enter submits the registration form",
+        "project": "chromium",
+        "duration": 310,
+        "outcome": "expected"
+      },
+      {
+        "title": "Pressing Enter submits the registration form",
+        "project": "firefox",
+        "duration": 806,
+        "outcome": "expected"
+      },
+      {
+        "title": "Pressing Enter submits the registration form",
+        "project": "webkit",
+        "duration": 820,
+        "outcome": "expected"
+      },
+      {
+        "title": "Full flow works on a mobile viewport",
+        "project": "chromium",
+        "duration": 685,
+        "outcome": "expected"
+      },
+      {
+        "title": "Full flow works on a mobile viewport",
+        "project": "firefox",
+        "duration": 998,
+        "outcome": "expected"
+      },
+      {
+        "title": "Full flow works on a mobile viewport",
+        "project": "webkit",
+        "duration": 1052,
+        "outcome": "expected"
+      },
+      {
+        "title": "Empty registration shows all required errors",
+        "project": "chromium",
+        "duration": 469,
+        "outcome": "expected"
+      },
+      {
+        "title": "Empty registration shows all required errors",
+        "project": "firefox",
+        "duration": 825,
+        "outcome": "expected"
+      },
+      {
+        "title": "Empty registration shows all required errors",
+        "project": "webkit",
+        "duration": 975,
+        "outcome": "expected"
+      },
+      {
+        "title": "Whitespace-only name is rejected",
+        "project": "chromium",
+        "duration": 344,
+        "outcome": "expected"
+      },
+      {
+        "title": "Whitespace-only name is rejected",
+        "project": "firefox",
+        "duration": 789,
+        "outcome": "expected"
+      },
+      {
+        "title": "Whitespace-only name is rejected",
+        "project": "webkit",
+        "duration": 955,
+        "outcome": "expected"
+      },
+      {
+        "title": "Invalid email format \"john\" is rejected",
+        "project": "chromium",
+        "duration": 404,
+        "outcome": "expected"
+      },
+      {
+        "title": "Invalid email format \"john\" is rejected",
+        "project": "firefox",
+        "duration": 1887,
+        "outcome": "expected"
+      },
+      {
+        "title": "Invalid email format \"john\" is rejected",
+        "project": "webkit",
+        "duration": 942,
+        "outcome": "expected"
+      },
+      {
+        "title": "Invalid email format \"john@example\" is rejected",
+        "project": "chromium",
+        "duration": 363,
+        "outcome": "expected"
+      },
+      {
+        "title": "Invalid email format \"john@example\" is rejected",
+        "project": "firefox",
+        "duration": 806,
+        "outcome": "expected"
+      },
+      {
+        "title": "Invalid email format \"john@example\" is rejected",
+        "project": "webkit",
+        "duration": 953,
+        "outcome": "expected"
+      },
+      {
+        "title": "Invalid email format \"john @example.com\" is rejected",
+        "project": "chromium",
+        "duration": 311,
+        "outcome": "expected"
+      },
+      {
+        "title": "Invalid email format \"john @example.com\" is rejected",
+        "project": "firefox",
+        "duration": 805,
+        "outcome": "expected"
+      },
+      {
+        "title": "Invalid email format \"john @example.com\" is rejected",
+        "project": "webkit",
+        "duration": 1027,
+        "outcome": "expected"
+      },
+      {
+        "title": "Password shorter than 8 characters is rejected",
+        "project": "chromium",
+        "duration": 378,
+        "outcome": "expected"
+      },
+      {
+        "title": "Password shorter than 8 characters is rejected",
+        "project": "firefox",
+        "duration": 793,
+        "outcome": "expected"
+      },
+      {
+        "title": "Password shorter than 8 characters is rejected",
+        "project": "webkit",
+        "duration": 1001,
+        "outcome": "expected"
+      },
+      {
+        "title": "Mismatched confirmation is rejected",
+        "project": "chromium",
+        "duration": 377,
+        "outcome": "expected"
+      },
+      {
+        "title": "Mismatched confirmation is rejected",
+        "project": "firefox",
+        "duration": 770,
+        "outcome": "expected"
+      },
+      {
+        "title": "Mismatched confirmation is rejected",
+        "project": "webkit",
+        "duration": 959,
+        "outcome": "expected"
+      },
+      {
+        "title": "Confirmation is not compared when password is empty",
+        "project": "chromium",
+        "duration": 326,
+        "outcome": "expected"
+      },
+      {
+        "title": "Confirmation is not compared when password is empty",
+        "project": "firefox",
+        "duration": 784,
+        "outcome": "expected"
+      },
+      {
+        "title": "Confirmation is not compared when password is empty",
+        "project": "webkit",
+        "duration": 1032,
+        "outcome": "expected"
+      },
+      {
+        "title": "Duplicate email cannot be registered twice",
+        "project": "chromium",
+        "duration": 530,
+        "outcome": "expected"
+      },
+      {
+        "title": "Duplicate email cannot be registered twice",
+        "project": "firefox",
+        "duration": 979,
+        "outcome": "expected"
+      },
+      {
+        "title": "Duplicate email cannot be registered twice",
+        "project": "webkit",
+        "duration": 1232,
+        "outcome": "expected"
+      },
+      {
+        "title": "Empty login shows required errors",
+        "project": "chromium",
+        "duration": 441,
+        "outcome": "expected"
+      },
+      {
+        "title": "Empty login shows required errors",
+        "project": "firefox",
+        "duration": 788,
+        "outcome": "expected"
+      },
+      {
+        "title": "Empty login shows required errors",
+        "project": "webkit",
+        "duration": 988,
+        "outcome": "expected"
+      },
+      {
+        "title": "Login with unregistered email is rejected",
+        "project": "chromium",
+        "duration": 350,
+        "outcome": "expected"
+      },
+      {
+        "title": "Login with unregistered email is rejected",
+        "project": "firefox",
+        "duration": 911,
+        "outcome": "expected"
+      },
+      {
+        "title": "Login with unregistered email is rejected",
+        "project": "webkit",
+        "duration": 1039,
+        "outcome": "expected"
+      },
+      {
+        "title": "Login with wrong-case password is rejected",
+        "project": "chromium",
+        "duration": 419,
+        "outcome": "expected"
+      },
+      {
+        "title": "Login with wrong-case password is rejected",
+        "project": "firefox",
+        "duration": 900,
+        "outcome": "expected"
+      },
+      {
+        "title": "Login with wrong-case password is rejected",
+        "project": "webkit",
+        "duration": 1123,
+        "outcome": "expected"
+      },
+      {
+        "title": "Progress bar renders at 5 percent with a Boost button",
+        "project": "chromium",
+        "duration": 477,
+        "outcome": "expected"
+      },
+      {
+        "title": "Progress bar renders at 5 percent with a Boost button",
+        "project": "firefox",
+        "duration": 1447,
+        "outcome": "expected"
+      },
+      {
+        "title": "Progress bar renders at 5 percent with a Boost button",
+        "project": "webkit",
+        "duration": 793,
+        "outcome": "expected"
+      },
+      {
+        "title": "Boost fills the progress bar to 95 percent",
+        "project": "chromium",
+        "duration": 6611,
+        "outcome": "expected"
+      },
+      {
+        "title": "Boost fills the progress bar to 95 percent",
+        "project": "firefox",
+        "duration": 7204,
+        "outcome": "expected"
+      },
+      {
+        "title": "Boost fills the progress bar to 95 percent",
+        "project": "webkit",
+        "duration": 6931,
+        "outcome": "expected"
+      },
+      {
+        "title": "Boost updates the percent attribute to 95",
+        "project": "chromium",
+        "duration": 6589,
+        "outcome": "expected"
+      },
+      {
+        "title": "Boost updates the percent attribute to 95",
+        "project": "firefox",
+        "duration": 6951,
+        "outcome": "expected"
+      },
+      {
+        "title": "Boost updates the percent attribute to 95",
+        "project": "webkit",
+        "duration": 6852,
+        "outcome": "expected"
+      },
+      {
+        "title": "Fill width updates before the percent attribute does",
+        "project": "chromium",
+        "duration": 353,
+        "outcome": "expected"
+      },
+      {
+        "title": "Fill width updates before the percent attribute does",
+        "project": "firefox",
+        "duration": 573,
+        "outcome": "expected"
+      },
+      {
+        "title": "Fill width updates before the percent attribute does",
+        "project": "webkit",
+        "duration": 797,
+        "outcome": "expected"
+      },
+      {
+        "title": "Rapid repeated boosts never exceed 95 percent",
+        "project": "chromium",
+        "duration": 6711,
+        "outcome": "expected"
+      },
+      {
+        "title": "Rapid repeated boosts never exceed 95 percent",
+        "project": "firefox",
+        "duration": 6663,
+        "outcome": "expected"
+      },
+      {
+        "title": "Rapid repeated boosts never exceed 95 percent",
+        "project": "webkit",
+        "duration": 6890,
+        "outcome": "expected"
+      },
+      {
+        "title": "Boost can be triggered with the keyboard only",
+        "project": "chromium",
+        "duration": 6613,
+        "outcome": "expected"
+      },
+      {
+        "title": "Boost can be triggered with the keyboard only",
+        "project": "firefox",
+        "duration": 7155,
+        "outcome": "expected"
+      },
+      {
+        "title": "Boost can be triggered with the keyboard only",
+        "project": "webkit",
+        "duration": 6725,
+        "outcome": "expected"
+      },
+      {
+        "title": "Boost works at a mobile viewport",
+        "project": "chromium",
+        "duration": 6586,
+        "outcome": "expected"
+      },
+      {
+        "title": "Boost works at a mobile viewport",
+        "project": "firefox",
+        "duration": 7021,
+        "outcome": "expected"
+      },
+      {
+        "title": "Boost works at a mobile viewport",
+        "project": "webkit",
+        "duration": 6961,
+        "outcome": "expected"
+      },
+      {
+        "title": "Percent attribute is clamped to the 0-100 range",
+        "project": "chromium",
+        "duration": 286,
+        "outcome": "expected"
+      },
+      {
+        "title": "Percent attribute is clamped to the 0-100 range",
+        "project": "firefox",
+        "duration": 823,
+        "outcome": "expected"
+      },
+      {
+        "title": "Percent attribute is clamped to the 0-100 range",
+        "project": "webkit",
+        "duration": 691,
+        "outcome": "expected"
+      },
+      {
+        "title": "Non-numeric percent falls back to 0%",
+        "project": "chromium",
+        "duration": 259,
+        "outcome": "expected"
+      },
+      {
+        "title": "Non-numeric percent falls back to 0%",
+        "project": "firefox",
+        "duration": 806,
+        "outcome": "expected"
+      },
+      {
+        "title": "Non-numeric percent falls back to 0%",
+        "project": "webkit",
+        "duration": 684,
+        "outcome": "expected"
+      },
+      {
+        "title": "Hovering Boost without clicking does not start progress",
+        "project": "chromium",
+        "duration": 281,
+        "outcome": "expected"
+      },
+      {
+        "title": "Hovering Boost without clicking does not start progress",
+        "project": "firefox",
+        "duration": 633,
+        "outcome": "expected"
+      },
+      {
+        "title": "Hovering Boost without clicking does not start progress",
+        "project": "webkit",
+        "duration": 834,
+        "outcome": "expected"
+      },
+      {
+        "title": "XPath cannot reach the button inside the shadow root",
+        "project": "chromium",
+        "duration": 322,
+        "outcome": "expected"
+      },
+      {
+        "title": "XPath cannot reach the button inside the shadow root",
+        "project": "firefox",
+        "duration": 1208,
+        "outcome": "expected"
+      },
+      {
+        "title": "XPath cannot reach the button inside the shadow root",
+        "project": "webkit",
+        "duration": 665,
+        "outcome": "expected"
+      },
+      {
+        "title": "Displays heading, instructions and ten numbered items",
+        "project": "chromium",
+        "duration": 450,
+        "outcome": "expected"
+      },
+      {
+        "title": "Displays heading, instructions and ten numbered items",
+        "project": "firefox",
+        "duration": 1009,
+        "outcome": "expected"
+      },
+      {
+        "title": "Displays heading, instructions and ten numbered items",
+        "project": "webkit",
+        "duration": 883,
+        "outcome": "expected"
+      },
+      {
+        "title": "List contains each of the richest people exactly once",
+        "project": "chromium",
+        "duration": 294,
+        "outcome": "expected"
+      },
+      {
+        "title": "List contains each of the richest people exactly once",
+        "project": "firefox",
+        "duration": 671,
+        "outcome": "expected"
+      },
+      {
+        "title": "List contains each of the richest people exactly once",
+        "project": "webkit",
+        "duration": 766,
+        "outcome": "expected"
+      },
+      {
+        "title": "Dragging an item onto another swaps their positions",
+        "project": "chromium",
+        "duration": 361,
+        "outcome": "expected"
+      },
+      {
+        "title": "Dragging an item onto another swaps their positions",
+        "project": "firefox",
+        "duration": 1271,
+        "outcome": "expected"
+      },
+      {
+        "title": "Dragging an item onto another swaps their positions",
+        "project": "webkit",
+        "duration": 1019,
+        "outcome": "expected"
+      },
+      {
+        "title": "Sorting into the correct order marks every item as right",
+        "project": "chromium",
+        "duration": 726,
+        "outcome": "expected"
+      },
+      {
+        "title": "Sorting into the correct order marks every item as right",
+        "project": "firefox",
+        "duration": 1105,
+        "outcome": "expected"
+      },
+      {
+        "title": "Sorting into the correct order marks every item as right",
+        "project": "webkit",
+        "duration": 1326,
+        "outcome": "expected"
+      },
+      {
+        "title": "Check Order marks each item right or wrong by its position",
+        "project": "chromium",
+        "duration": 329,
+        "outcome": "expected"
+      },
+      {
+        "title": "Check Order marks each item right or wrong by its position",
+        "project": "firefox",
+        "duration": 636,
+        "outcome": "expected"
+      },
+      {
+        "title": "Check Order marks each item right or wrong by its position",
+        "project": "webkit",
+        "duration": 891,
+        "outcome": "expected"
+      },
+      {
+        "title": "Dropping an item onto itself leaves the order unchanged",
+        "project": "chromium",
+        "duration": 356,
+        "outcome": "expected"
+      },
+      {
+        "title": "Dropping an item onto itself leaves the order unchanged",
+        "project": "firefox",
+        "duration": 1149,
+        "outcome": "expected"
+      },
+      {
+        "title": "Dropping an item onto itself leaves the order unchanged",
+        "project": "webkit",
+        "duration": 895,
+        "outcome": "expected"
+      },
+      {
+        "title": "Swapping the same pair twice restores the original order",
+        "project": "chromium",
+        "duration": 423,
+        "outcome": "expected"
+      },
+      {
+        "title": "Swapping the same pair twice restores the original order",
+        "project": "firefox",
+        "duration": 806,
+        "outcome": "expected"
+      },
+      {
+        "title": "Swapping the same pair twice restores the original order",
+        "project": "webkit",
+        "duration": 979,
+        "outcome": "expected"
+      },
+      {
+        "title": "Position numbers stay fixed while names move",
+        "project": "chromium",
+        "duration": 426,
+        "outcome": "expected"
+      },
+      {
+        "title": "Position numbers stay fixed while names move",
+        "project": "firefox",
+        "duration": 798,
+        "outcome": "expected"
+      },
+      {
+        "title": "Position numbers stay fixed while names move",
+        "project": "webkit",
+        "duration": 1030,
+        "outcome": "expected"
+      },
+      {
+        "title": "Initial order is shuffled on every load",
+        "project": "chromium",
+        "duration": 491,
+        "outcome": "expected"
+      },
+      {
+        "title": "Initial order is shuffled on every load",
+        "project": "firefox",
+        "duration": 1026,
+        "outcome": "expected"
+      },
+      {
+        "title": "Initial order is shuffled on every load",
+        "project": "webkit",
+        "duration": 1023,
+        "outcome": "expected"
+      },
+      {
+        "title": "Check Order can be triggered with the keyboard",
+        "project": "chromium",
+        "duration": 312,
+        "outcome": "expected"
+      },
+      {
+        "title": "Check Order can be triggered with the keyboard",
+        "project": "firefox",
+        "duration": 1446,
+        "outcome": "expected"
+      },
+      {
+        "title": "Check Order can be triggered with the keyboard",
+        "project": "webkit",
+        "duration": 816,
+        "outcome": "expected"
+      },
+      {
+        "title": "Dragging works on a mobile viewport",
+        "project": "chromium",
+        "duration": 401,
+        "outcome": "expected"
+      },
+      {
+        "title": "Dragging works on a mobile viewport",
+        "project": "firefox",
+        "duration": 966,
+        "outcome": "expected"
+      },
+      {
+        "title": "Dragging works on a mobile viewport",
+        "project": "webkit",
+        "duration": 696,
+        "outcome": "expected"
+      },
+      {
+        "title": "Items are not marked before Check Order is clicked",
+        "project": "chromium",
+        "duration": 368,
+        "outcome": "expected"
+      },
+      {
+        "title": "Items are not marked before Check Order is clicked",
+        "project": "firefox",
+        "duration": 705,
+        "outcome": "expected"
+      },
+      {
+        "title": "Items are not marked before Check Order is clicked",
+        "project": "webkit",
+        "duration": 901,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking an item without dragging does not reorder",
+        "project": "chromium",
+        "duration": 348,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking an item without dragging does not reorder",
+        "project": "firefox",
+        "duration": 792,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking an item without dragging does not reorder",
+        "project": "webkit",
+        "duration": 943,
+        "outcome": "expected"
+      },
+      {
+        "title": "Check Order does not reorder the list",
+        "project": "chromium",
+        "duration": 356,
+        "outcome": "expected"
+      },
+      {
+        "title": "Check Order does not reorder the list",
+        "project": "firefox",
+        "duration": 698,
+        "outcome": "expected"
+      },
+      {
+        "title": "Check Order does not reorder the list",
+        "project": "webkit",
+        "duration": 955,
+        "outcome": "expected"
+      },
+      {
+        "title": "Item moved out of place after a correct check keeps both classes",
+        "project": "chromium",
+        "duration": 755,
+        "outcome": "expected"
+      },
+      {
+        "title": "Item moved out of place after a correct check keeps both classes",
+        "project": "firefox",
+        "duration": 1106,
+        "outcome": "expected"
+      },
+      {
+        "title": "Item moved out of place after a correct check keeps both classes",
+        "project": "webkit",
+        "duration": 1449,
+        "outcome": "expected"
+      },
+      {
+        "title": "Default state shows two preset tags",
+        "project": "chromium",
+        "duration": 471,
+        "outcome": "expected"
+      },
+      {
+        "title": "Default state shows two preset tags",
+        "project": "firefox",
+        "duration": 731,
+        "outcome": "expected"
+      },
+      {
+        "title": "Default state shows two preset tags",
+        "project": "webkit",
+        "duration": 872,
+        "outcome": "expected"
+      },
+      {
+        "title": "Enter adds a tag and clears the input",
+        "project": "chromium",
+        "duration": 274,
+        "outcome": "expected"
+      },
+      {
+        "title": "Enter adds a tag and clears the input",
+        "project": "firefox",
+        "duration": 860,
+        "outcome": "expected"
+      },
+      {
+        "title": "Enter adds a tag and clears the input",
+        "project": "webkit",
+        "duration": 753,
+        "outcome": "expected"
+      },
+      {
+        "title": "Comma-separated value adds several tags at once",
+        "project": "chromium",
+        "duration": 292,
+        "outcome": "expected"
+      },
+      {
+        "title": "Comma-separated value adds several tags at once",
+        "project": "firefox",
+        "duration": 839,
+        "outcome": "expected"
+      },
+      {
+        "title": "Comma-separated value adds several tags at once",
+        "project": "webkit",
+        "duration": 725,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking x removes a single tag",
+        "project": "chromium",
+        "duration": 277,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking x removes a single tag",
+        "project": "firefox",
+        "duration": 709,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clicking x removes a single tag",
+        "project": "webkit",
+        "duration": 945,
+        "outcome": "expected"
+      },
+      {
+        "title": "Remove All clears every tag",
+        "project": "chromium",
+        "duration": 292,
+        "outcome": "expected"
+      },
+      {
+        "title": "Remove All clears every tag",
+        "project": "firefox",
+        "duration": 1647,
+        "outcome": "expected"
+      },
+      {
+        "title": "Remove All clears every tag",
+        "project": "webkit",
+        "duration": 837,
+        "outcome": "expected"
+      },
+      {
+        "title": "Two characters is the minimum accepted tag length",
+        "project": "chromium",
+        "duration": 599,
+        "outcome": "expected"
+      },
+      {
+        "title": "Two characters is the minimum accepted tag length",
+        "project": "firefox",
+        "duration": 858,
+        "outcome": "expected"
+      },
+      {
+        "title": "Two characters is the minimum accepted tag length",
+        "project": "webkit",
+        "duration": 729,
+        "outcome": "expected"
+      },
+      {
+        "title": "Repeated whitespace inside a tag is collapsed",
+        "project": "chromium",
+        "duration": 272,
+        "outcome": "expected"
+      },
+      {
+        "title": "Repeated whitespace inside a tag is collapsed",
+        "project": "firefox",
+        "duration": 781,
+        "outcome": "expected"
+      },
+      {
+        "title": "Repeated whitespace inside a tag is collapsed",
+        "project": "webkit",
+        "duration": 785,
+        "outcome": "expected"
+      },
+      {
+        "title": "Duplicate check is case-sensitive",
+        "project": "chromium",
+        "duration": 362,
+        "outcome": "expected"
+      },
+      {
+        "title": "Duplicate check is case-sensitive",
+        "project": "firefox",
+        "duration": 1092,
+        "outcome": "expected"
+      },
+      {
+        "title": "Duplicate check is case-sensitive",
+        "project": "webkit",
+        "duration": 703,
+        "outcome": "expected"
+      },
+      {
+        "title": "Limit of 10 tags blocks further additions",
+        "project": "chromium",
+        "duration": 441,
+        "outcome": "expected"
+      },
+      {
+        "title": "Limit of 10 tags blocks further additions",
+        "project": "firefox",
+        "duration": 767,
+        "outcome": "expected"
+      },
+      {
+        "title": "Limit of 10 tags blocks further additions",
+        "project": "webkit",
+        "duration": 941,
+        "outcome": "expected"
+      },
+      {
+        "title": "Comma list can exceed the 10-tag limit",
+        "project": "chromium",
+        "duration": 361,
+        "outcome": "expected"
+      },
+      {
+        "title": "Comma list can exceed the 10-tag limit",
+        "project": "firefox",
+        "duration": 767,
+        "outcome": "expected"
+      },
+      {
+        "title": "Comma list can exceed the 10-tag limit",
+        "project": "webkit",
+        "duration": 926,
+        "outcome": "expected"
+      },
+      {
+        "title": "Trailing comma adds an empty tag",
+        "project": "chromium",
+        "duration": 476,
+        "outcome": "expected"
+      },
+      {
+        "title": "Trailing comma adds an empty tag",
+        "project": "firefox",
+        "duration": 983,
+        "outcome": "expected"
+      },
+      {
+        "title": "Trailing comma adds an empty tag",
+        "project": "webkit",
+        "duration": 736,
+        "outcome": "expected"
+      },
+      {
+        "title": "Rapid successive additions keep order",
+        "project": "chromium",
+        "duration": 307,
+        "outcome": "expected"
+      },
+      {
+        "title": "Rapid successive additions keep order",
+        "project": "firefox",
+        "duration": 1230,
+        "outcome": "expected"
+      },
+      {
+        "title": "Rapid successive additions keep order",
+        "project": "webkit",
+        "duration": 814,
+        "outcome": "expected"
+      },
+      {
+        "title": "Removed tag can be added again",
+        "project": "chromium",
+        "duration": 341,
+        "outcome": "expected"
+      },
+      {
+        "title": "Removed tag can be added again",
+        "project": "firefox",
+        "duration": 715,
+        "outcome": "expected"
+      },
+      {
+        "title": "Removed tag can be added again",
+        "project": "webkit",
+        "duration": 956,
+        "outcome": "expected"
+      },
+      {
+        "title": "Adding and removing works on a mobile viewport",
+        "project": "chromium",
+        "duration": 642,
+        "outcome": "expected"
+      },
+      {
+        "title": "Adding and removing works on a mobile viewport",
+        "project": "firefox",
+        "duration": 1929,
+        "outcome": "expected"
+      },
+      {
+        "title": "Adding and removing works on a mobile viewport",
+        "project": "webkit",
+        "duration": 1671,
+        "outcome": "expected"
+      },
+      {
+        "title": "Single-character tag is rejected",
+        "project": "chromium",
+        "duration": 296,
+        "outcome": "expected"
+      },
+      {
+        "title": "Single-character tag is rejected",
+        "project": "firefox",
+        "duration": 1506,
+        "outcome": "expected"
+      },
+      {
+        "title": "Single-character tag is rejected",
+        "project": "webkit",
+        "duration": 702,
+        "outcome": "expected"
+      },
+      {
+        "title": "Duplicate tag is rejected",
+        "project": "chromium",
+        "duration": 309,
+        "outcome": "expected"
+      },
+      {
+        "title": "Duplicate tag is rejected",
+        "project": "firefox",
+        "duration": 550,
+        "outcome": "expected"
+      },
+      {
+        "title": "Duplicate tag is rejected",
+        "project": "webkit",
+        "duration": 774,
+        "outcome": "expected"
+      },
+      {
+        "title": "Whitespace-only tag is rejected",
+        "project": "chromium",
+        "duration": 391,
+        "outcome": "expected"
+      },
+      {
+        "title": "Whitespace-only tag is rejected",
+        "project": "firefox",
+        "duration": 634,
+        "outcome": "expected"
+      },
+      {
+        "title": "Whitespace-only tag is rejected",
+        "project": "webkit",
+        "duration": 722,
+        "outcome": "expected"
+      },
+      {
+        "title": "Typing a comma alone does not commit a tag",
+        "project": "chromium",
+        "duration": 279,
+        "outcome": "expected"
+      },
+      {
+        "title": "Typing a comma alone does not commit a tag",
+        "project": "firefox",
+        "duration": 826,
+        "outcome": "expected"
+      },
+      {
+        "title": "Typing a comma alone does not commit a tag",
+        "project": "webkit",
+        "duration": 710,
+        "outcome": "expected"
+      },
+      {
+        "title": "Remove All on an empty list keeps the counter at 10",
+        "project": "chromium",
+        "duration": 329,
+        "outcome": "expected"
+      },
+      {
+        "title": "Remove All on an empty list keeps the counter at 10",
+        "project": "firefox",
+        "duration": 824,
+        "outcome": "expected"
+      },
+      {
+        "title": "Remove All on an empty list keeps the counter at 10",
+        "project": "webkit",
+        "duration": 1048,
+        "outcome": "expected"
+      },
+      {
+        "title": "Initial state shows no file selected",
+        "project": "chromium",
+        "duration": 633,
+        "outcome": "expected"
+      },
+      {
+        "title": "Initial state shows no file selected",
+        "project": "firefox",
+        "duration": 640,
+        "outcome": "expected"
+      },
+      {
+        "title": "Initial state shows no file selected",
+        "project": "webkit",
+        "duration": 794,
+        "outcome": "expected"
+      },
+      {
+        "title": "File input accepts multiple PNG and JPEG images",
+        "project": "chromium",
+        "duration": 294,
+        "outcome": "expected"
+      },
+      {
+        "title": "File input accepts multiple PNG and JPEG images",
+        "project": "firefox",
+        "duration": 699,
+        "outcome": "expected"
+      },
+      {
+        "title": "File input accepts multiple PNG and JPEG images",
+        "project": "webkit",
+        "duration": 728,
+        "outcome": "expected"
+      },
+      {
+        "title": "Upload a single PNG image shows its preview",
+        "project": "chromium",
+        "duration": 348,
+        "outcome": "expected"
+      },
+      {
+        "title": "Upload a single PNG image shows its preview",
+        "project": "firefox",
+        "duration": 771,
+        "outcome": "expected"
+      },
+      {
+        "title": "Upload a single PNG image shows its preview",
+        "project": "webkit",
+        "duration": 805,
+        "outcome": "expected"
+      },
+      {
+        "title": "Upload a single JPEG image shows its preview",
+        "project": "chromium",
+        "duration": 293,
+        "outcome": "expected"
+      },
+      {
+        "title": "Upload a single JPEG image shows its preview",
+        "project": "firefox",
+        "duration": 696,
+        "outcome": "expected"
+      },
+      {
+        "title": "Upload a single JPEG image shows its preview",
+        "project": "webkit",
+        "duration": 824,
+        "outcome": "expected"
+      },
+      {
+        "title": "Upload multiple images shows a preview for each",
+        "project": "chromium",
+        "duration": 277,
+        "outcome": "expected"
+      },
+      {
+        "title": "Upload multiple images shows a preview for each",
+        "project": "firefox",
+        "duration": 550,
+        "outcome": "expected"
+      },
+      {
+        "title": "Upload multiple images shows a preview for each",
+        "project": "webkit",
+        "duration": 817,
+        "outcome": "expected"
+      },
+      {
+        "title": "Upload through the native file chooser",
+        "project": "chromium",
+        "duration": 429,
+        "outcome": "expected"
+      },
+      {
+        "title": "Upload through the native file chooser",
+        "project": "firefox",
+        "duration": 1452,
+        "outcome": "expected"
+      },
+      {
+        "title": "Upload through the native file chooser",
+        "project": "webkit",
+        "duration": 1054,
+        "outcome": "expected"
+      },
+      {
+        "title": "New selection replaces the previous previews",
+        "project": "chromium",
+        "duration": 329,
+        "outcome": "expected"
+      },
+      {
+        "title": "New selection replaces the previous previews",
+        "project": "firefox",
+        "duration": 626,
+        "outcome": "expected"
+      },
+      {
+        "title": "New selection replaces the previous previews",
+        "project": "webkit",
+        "duration": 778,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clearing the selection removes all previews",
+        "project": "chromium",
+        "duration": 271,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clearing the selection removes all previews",
+        "project": "firefox",
+        "duration": 693,
+        "outcome": "expected"
+      },
+      {
+        "title": "Clearing the selection removes all previews",
+        "project": "webkit",
+        "duration": 779,
+        "outcome": "expected"
+      },
+      {
+        "title": "Upload many images at once",
+        "project": "chromium",
+        "duration": 287,
+        "outcome": "expected"
+      },
+      {
+        "title": "Upload many images at once",
+        "project": "firefox",
+        "duration": 698,
+        "outcome": "expected"
+      },
+      {
+        "title": "Upload many images at once",
+        "project": "webkit",
+        "duration": 765,
+        "outcome": "expected"
+      },
+      {
+        "title": "Upload a large file",
+        "project": "chromium",
+        "duration": 1258,
+        "outcome": "expected"
+      },
+      {
+        "title": "Upload a large file",
+        "project": "firefox",
+        "duration": 1164,
+        "outcome": "expected"
+      },
+      {
+        "title": "Upload a large file",
+        "project": "webkit",
+        "duration": 1403,
+        "outcome": "expected"
+      },
+      {
+        "title": "Upload an empty image file",
+        "project": "chromium",
+        "duration": 269,
+        "outcome": "expected"
+      },
+      {
+        "title": "Upload an empty image file",
+        "project": "firefox",
+        "duration": 848,
+        "outcome": "expected"
+      },
+      {
+        "title": "Upload an empty image file",
+        "project": "webkit",
+        "duration": 770,
+        "outcome": "expected"
+      },
+      {
+        "title": "File names with spaces and unicode are shown as-is",
+        "project": "chromium",
+        "duration": 278,
+        "outcome": "expected"
+      },
+      {
+        "title": "File names with spaces and unicode are shown as-is",
+        "project": "firefox",
+        "duration": 654,
+        "outcome": "expected"
+      },
+      {
+        "title": "File names with spaces and unicode are shown as-is",
+        "project": "webkit",
+        "duration": 818,
+        "outcome": "expected"
+      },
+      {
+        "title": "Unsupported file type is still accepted with a broken preview",
+        "project": "chromium",
+        "duration": 290,
+        "outcome": "expected"
+      },
+      {
+        "title": "Unsupported file type is still accepted with a broken preview",
+        "project": "firefox",
+        "duration": 618,
+        "outcome": "expected"
+      },
+      {
+        "title": "Unsupported file type is still accepted with a broken preview",
+        "project": "webkit",
+        "duration": 983,
+        "outcome": "expected"
+      },
+      {
+        "title": "Image extension with non-image content does not render",
+        "project": "chromium",
+        "duration": 312,
+        "outcome": "expected"
+      },
+      {
+        "title": "Image extension with non-image content does not render",
+        "project": "firefox",
+        "duration": 603,
+        "outcome": "expected"
+      },
+      {
+        "title": "Image extension with non-image content does not render",
+        "project": "webkit",
+        "duration": 936,
+        "outcome": "expected"
+      },
+      {
+        "title": "Native file input is hidden behind the styled label",
+        "project": "chromium",
+        "duration": 255,
+        "outcome": "expected"
+      },
+      {
+        "title": "Native file input is hidden behind the styled label",
+        "project": "firefox",
+        "duration": 540,
+        "outcome": "expected"
+      },
+      {
+        "title": "Native file input is hidden behind the styled label",
+        "project": "webkit",
+        "duration": 748,
+        "outcome": "expected"
+      },
+      {
+        "title": "Initial state shows six empty boxes with the first focused",
+        "project": "chromium",
+        "duration": 447,
+        "outcome": "expected"
+      },
+      {
+        "title": "Initial state shows six empty boxes with the first focused",
+        "project": "firefox",
+        "duration": 1703,
+        "outcome": "expected"
+      },
+      {
+        "title": "Initial state shows six empty boxes with the first focused",
+        "project": "webkit",
+        "duration": 942,
+        "outcome": "expected"
+      },
+      {
+        "title": "Correct code shows Success and hides the form",
+        "project": "chromium",
+        "duration": 552,
+        "outcome": "expected"
+      },
+      {
+        "title": "Correct code shows Success and hides the form",
+        "project": "firefox",
+        "duration": 1023,
+        "outcome": "expected"
+      },
+      {
+        "title": "Correct code shows Success and hides the form",
+        "project": "webkit",
+        "duration": 1082,
+        "outcome": "expected"
+      },
+      {
+        "title": "Keyboard-only entry advances focus box by box",
+        "project": "chromium",
+        "duration": 495,
+        "outcome": "expected"
+      },
+      {
+        "title": "Keyboard-only entry advances focus box by box",
+        "project": "firefox",
+        "duration": 753,
+        "outcome": "expected"
+      },
+      {
+        "title": "Keyboard-only entry advances focus box by box",
+        "project": "webkit",
+        "duration": 940,
+        "outcome": "expected"
+      },
+      {
+        "title": "Typing into a filled box replaces its digit",
+        "project": "chromium",
+        "duration": 446,
+        "outcome": "expected"
+      },
+      {
+        "title": "Typing into a filled box replaces its digit",
+        "project": "firefox",
+        "duration": 683,
+        "outcome": "expected"
+      },
+      {
+        "title": "Typing into a filled box replaces its digit",
+        "project": "webkit",
+        "duration": 846,
+        "outcome": "expected"
+      },
+      {
+        "title": "Focus stays on the last box after typing in it",
+        "project": "chromium",
+        "duration": 375,
+        "outcome": "expected"
+      },
+      {
+        "title": "Focus stays on the last box after typing in it",
+        "project": "firefox",
+        "duration": 706,
+        "outcome": "expected"
+      },
+      {
+        "title": "Focus stays on the last box after typing in it",
+        "project": "webkit",
+        "duration": 862,
+        "outcome": "expected"
+      },
+      {
+        "title": "Backspace moves focus to the previous box",
+        "project": "chromium",
+        "duration": 443,
+        "outcome": "expected"
+      },
+      {
+        "title": "Backspace moves focus to the previous box",
+        "project": "firefox",
+        "duration": 860,
+        "outcome": "expected"
+      },
+      {
+        "title": "Backspace moves focus to the previous box",
+        "project": "webkit",
+        "duration": 942,
+        "outcome": "expected"
+      },
+      {
+        "title": "Backspace on the first box keeps focus there",
+        "project": "chromium",
+        "duration": 377,
+        "outcome": "expected"
+      },
+      {
+        "title": "Backspace on the first box keeps focus there",
+        "project": "firefox",
+        "duration": 816,
+        "outcome": "expected"
+      },
+      {
+        "title": "Backspace on the first box keeps focus there",
+        "project": "webkit",
+        "duration": 824,
+        "outcome": "expected"
+      },
+      {
+        "title": "Correcting a wrong last digit completes verification",
+        "project": "chromium",
+        "duration": 485,
+        "outcome": "expected"
+      },
+      {
+        "title": "Correcting a wrong last digit completes verification",
+        "project": "firefox",
+        "duration": 968,
+        "outcome": "expected"
+      },
+      {
+        "title": "Correcting a wrong last digit completes verification",
+        "project": "webkit",
+        "duration": 1190,
+        "outcome": "expected"
+      },
+      {
+        "title": "Verification works on a mobile viewport",
+        "project": "chromium",
+        "duration": 482,
+        "outcome": "expected"
+      },
+      {
+        "title": "Verification works on a mobile viewport",
+        "project": "firefox",
+        "duration": 864,
+        "outcome": "expected"
+      },
+      {
+        "title": "Verification works on a mobile viewport",
+        "project": "webkit",
+        "duration": 958,
+        "outcome": "expected"
+      },
+      {
+        "title": "Space key advances focus without entering a value",
+        "project": "chromium",
+        "duration": 334,
+        "outcome": "expected"
+      },
+      {
+        "title": "Space key advances focus without entering a value",
+        "project": "firefox",
+        "duration": 748,
+        "outcome": "expected"
+      },
+      {
+        "title": "Space key advances focus without entering a value",
+        "project": "webkit",
+        "duration": 776,
+        "outcome": "expected"
+      },
+      {
+        "title": "Wrong code does not verify",
+        "project": "chromium",
+        "duration": 469,
+        "outcome": "expected"
+      },
+      {
+        "title": "Wrong code does not verify",
+        "project": "firefox",
+        "duration": 1904,
+        "outcome": "expected"
+      },
+      {
+        "title": "Wrong code does not verify",
+        "project": "webkit",
+        "duration": 1138,
+        "outcome": "expected"
+      },
+      {
+        "title": "Incomplete code does not verify",
+        "project": "chromium",
+        "duration": 463,
+        "outcome": "expected"
+      },
+      {
+        "title": "Incomplete code does not verify",
+        "project": "firefox",
+        "duration": 911,
+        "outcome": "expected"
+      },
+      {
+        "title": "Incomplete code does not verify",
+        "project": "webkit",
+        "duration": 1109,
+        "outcome": "expected"
+      },
+      {
+        "title": "Non-numeric key is ignored and does not advance focus",
+        "project": "chromium",
+        "duration": 310,
+        "outcome": "expected"
+      },
+      {
+        "title": "Non-numeric key is ignored and does not advance focus",
+        "project": "firefox",
+        "duration": 804,
+        "outcome": "expected"
+      },
+      {
+        "title": "Non-numeric key is ignored and does not advance focus",
+        "project": "webkit",
+        "duration": 790,
+        "outcome": "expected"
+      },
+      {
+        "title": "Code set without key events is not verified",
+        "project": "chromium",
+        "duration": 359,
+        "outcome": "expected"
+      },
+      {
+        "title": "Code set without key events is not verified",
+        "project": "firefox",
+        "duration": 740,
+        "outcome": "expected"
+      },
+      {
+        "title": "Code set without key events is not verified",
+        "project": "webkit",
+        "duration": 889,
         "outcome": "expected"
       }
     ]
